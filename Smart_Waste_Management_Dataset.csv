@@ -1,0 +1,601 @@
+﻿Zone,Waste_Type,Ward,Sum of Generated_kg,Vehicle_Type,Sum of Disposed_kg,Sum of Recycled_kg,Year,Quarter,Month,Day,Collection_Check,Collection_Status,Disposal_Check,Sum of Trips,Record_ID,Recycling_Check
+East,E-waste,Ward 7,93.2,Compactor Truck,41.2,45.5,2025,Qtr 1,March,5,Valid,Partially Collected,Valid,2,WM1259,Valid
+East,E-waste,Ward 7,66.6,Compactor Truck,21.3,37.4,2025,Qtr 4,December,5,Valid,Partially Collected,Valid,4,WM1499,Valid
+East,E-waste,Ward 7,91,Electric Collection Van,31.1,51.6,2025,Qtr 2,April,19,Valid,Partially Collected,Valid,5,WM1419,Valid
+East,E-waste,Ward 7,135.1,Electric Collection Van,33.9,61.6,2025,Qtr 3,August,7,Valid,Low Collection,Valid,1,WM1531,Valid
+East,E-waste,Ward 7,92.3,Electric Collection Van,34.5,36.4,2025,Qtr 4,October,13,Valid,Low Collection,Valid,5,WM1278,Valid
+East,E-waste,Ward 7,109.4,Mini Truck,26.7,65.5,2025,Qtr 3,August,6,Valid,Partially Collected,Valid,4,WM1455,Valid
+East,E-waste,Ward 7,120.9,Tipper Truck,31.1,58.3,2025,Qtr 4,October,18,Valid,Low Collection,Valid,1,WM1071,Valid
+East,E-waste,Ward 8,74.8,Compactor Truck,25.4,30.3,2025,Qtr 2,June,19,Valid,Low Collection,Valid,1,WM1231,Valid
+East,E-waste,Ward 8,114,Compactor Truck,35.3,76,2025,Qtr 3,July,19,Valid,Fully Collected,Valid,2,WM1029,Valid
+East,E-waste,Ward 8,103.2,Compactor Truck,40.1,56.5,2025,Qtr 3,September,7,Valid,Partially Collected,Valid,2,WM1060,Valid
+East,E-waste,Ward 8,72.6,Mini Truck,15.2,42.5,2025,Qtr 2,May,16,Valid,Low Collection,Valid,4,WM1068,Valid
+East,E-waste,Ward 8,72,Mini Truck,30.1,27.9,2025,Qtr 3,September,7,Valid,Partially Collected,Valid,1,WM1191,Valid
+East,E-waste,Ward 8,78.1,Tipper Truck,20.1,37.1,2025,Qtr 4,October,29,Valid,Low Collection,Valid,2,WM1302,Valid
+East,Glass,Ward 7,255.2,Compactor Truck,52.4,149.7,2025,Qtr 2,April,26,Valid,Low Collection,Valid,1,WM1338,Valid
+East,Glass,Ward 7,292.2,Compactor Truck,35.5,225.6,2025,Qtr 2,May,2,Valid,Partially Collected,Valid,1,WM1294,Valid
+East,Glass,Ward 7,307.7,Compactor Truck,40.8,183.7,2025,Qtr 4,November,1,Valid,Low Collection,Valid,3,WM1582,Valid
+East,Glass,Ward 7,249.6,Mini Truck,32.9,182.7,2025,Qtr 3,July,19,Valid,Partially Collected,Valid,3,WM1057,Valid
+East,Glass,Ward 7,265.3,Tipper Truck,43.7,136.8,2025,Qtr 2,June,7,Valid,Low Collection,Valid,4,WM1473,Valid
+East,Glass,Ward 8,316.1,Compactor Truck,44.8,250,2025,Qtr 1,February,26,Valid,Partially Collected,Valid,3,WM1536,Valid
+East,Glass,Ward 8,209.4,Compactor Truck,65.5,105.1,2025,Qtr 1,March,25,Valid,Partially Collected,Valid,4,WM1412,Valid
+East,Glass,Ward 8,283.1,Compactor Truck,36.9,177.1,2025,Qtr 2,April,13,Valid,Low Collection,Valid,3,WM1399,Valid
+East,Glass,Ward 8,205.8,Compactor Truck,35.7,116.2,2025,Qtr 3,August,20,Valid,Low Collection,Valid,4,WM1341,Valid
+East,Glass,Ward 8,293.2,Electric Collection Van,57.3,213.2,2025,Qtr 1,March,15,Valid,Partially Collected,Valid,3,WM1339,Valid
+East,Glass,Ward 8,234.1,Tipper Truck,69.1,121.2,2025,Qtr 3,July,19,Valid,Partially Collected,Valid,5,WM1229,Valid
+East,Glass,Ward 8,295,Tipper Truck,100.4,170.1,2025,Qtr 4,December,18,Valid,Partially Collected,Valid,2,WM1337,Valid
+East,Metal,Ward 7,138.7,Electric Collection Van,16.9,87,2025,Qtr 3,August,31,Valid,Low Collection,Valid,4,WM1479,Valid
+East,Metal,Ward 7,196.5,Electric Collection Van,42.7,151.8,2025,Qtr 4,October,26,Valid,Fully Collected,Valid,5,WM1514,Valid
+East,Metal,Ward 7,189.8,Mini Truck,19.5,113,2025,Qtr 1,February,11,Valid,Low Collection,Valid,4,WM1501,Valid
+East,Metal,Ward 7,108.6,Mini Truck,26.5,78.1,2025,Qtr 1,March,29,Valid,Fully Collected,Valid,2,WM1189,Valid
+East,Metal,Ward 7,204.6,Mini Truck,56.1,120.7,2025,Qtr 2,April,28,Valid,Partially Collected,Valid,1,WM1595,Valid
+East,Metal,Ward 7,126.5,Tipper Truck,28.9,57.3,2025,Qtr 1,February,28,Valid,Low Collection,Valid,3,WM1178,Valid
+East,Metal,Ward 7,163.1,Tipper Truck,35.1,84.3,2025,Qtr 2,June,16,Valid,Low Collection,Valid,1,WM1537,Valid
+East,Metal,Ward 7,145.5,Tipper Truck,44.1,97.4,2025,Qtr 3,August,19,Valid,Fully Collected,Valid,5,WM1192,Valid
+East,Metal,Ward 8,188.5,Compactor Truck,15.3,114.7,2025,Qtr 1,February,13,Valid,Low Collection,Valid,1,WM1198,Valid
+East,Metal,Ward 8,183.9,Compactor Truck,36.7,95,2025,Qtr 2,May,17,Valid,Low Collection,Valid,4,WM1374,Valid
+East,Metal,Ward 8,103.9,Compactor Truck,19.9,68.1,2025,Qtr 3,September,5,Valid,Partially Collected,Valid,4,WM1049,Valid
+East,Metal,Ward 8,165.3,Electric Collection Van,39.7,100.8,2025,Qtr 4,October,12,Valid,Partially Collected,Valid,2,WM1112,Valid
+East,Metal,Ward 8,157,Mini Truck,23.8,101.2,2025,Qtr 2,May,7,Valid,Low Collection,Valid,3,WM1139,Valid
+East,Metal,Ward 8,186,Mini Truck,20.4,121.9,2025,Qtr 4,December,7,Valid,Low Collection,Valid,2,WM1470,Valid
+East,Metal,Ward 8,225.2,Tipper Truck,36.1,132.6,2025,Qtr 3,July,30,Valid,Low Collection,Valid,5,WM1535,Valid
+East,Metal,Ward 8,83.5,Tipper Truck,20.6,51.4,2025,Qtr 3,August,24,Valid,Partially Collected,Valid,4,WM1026,Valid
+East,Metal,Ward 8,293.2,Tipper Truck,27.4,245.8,2025,Qtr 4,November,7,Valid,Partially Collected,Valid,2,WM1297,Valid
+East,Organic,Ward 7,648.9,Compactor Truck,414.4,146.7,2025,Qtr 1,January,17,Valid,Partially Collected,Valid,5,WM1397,Valid
+East,Organic,Ward 7,856.1,Compactor Truck,533.4,55.4,2025,Qtr 1,January,22,Valid,Low Collection,Valid,2,WM1150,Valid
+East,Organic,Ward 7,995.3,Compactor Truck,695.7,123,2025,Qtr 1,February,21,Valid,Partially Collected,Valid,5,WM1329,Valid
+East,Organic,Ward 7,817.7,Compactor Truck,556.5,56.9,2025,Qtr 2,April,26,Valid,Low Collection,Valid,4,WM1309,Valid
+East,Organic,Ward 7,1029.7,Compactor Truck,752.1,116.4,2025,Qtr 2,May,13,Valid,Partially Collected,Valid,2,WM1053,Valid
+East,Organic,Ward 7,552.3,Compactor Truck,449.7,39.6,2025,Qtr 2,June,14,Valid,Partially Collected,Valid,4,WM1031,Valid
+East,Organic,Ward 7,1224.2,Compactor Truck,875.4,317.8,2025,Qtr 3,August,10,Valid,Fully Collected,Valid,2,WM1193,Valid
+East,Organic,Ward 7,480.2,Compactor Truck,295.3,84.1,2025,Qtr 3,August,29,Valid,Low Collection,Valid,4,WM1316,Valid
+East,Organic,Ward 7,720.2,Compactor Truck,454.9,164.3,2025,Qtr 4,November,22,Valid,Partially Collected,Valid,4,WM1389,Valid
+East,Organic,Ward 7,970.5,Compactor Truck,632.9,183.4,2025,Qtr 4,November,27,Valid,Partially Collected,Valid,4,WM1067,Valid
+East,Organic,Ward 7,931.4,Compactor Truck,550.8,91.5,2025,Qtr 4,December,1,Valid,Low Collection,Valid,4,WM1153,Valid
+East,Organic,Ward 7,928.4,Electric Collection Van,588.2,178.1,2025,Qtr 1,March,8,Valid,Partially Collected,Valid,2,WM1564,Valid
+East,Organic,Ward 7,1115.9,Electric Collection Van,724.9,255,2025,Qtr 4,November,9,Valid,Partially Collected,Valid,1,WM1125,Valid
+East,Organic,Ward 7,622.5,Electric Collection Van,510.2,97.6,2025,Qtr 4,December,20,Valid,Fully Collected,Valid,5,WM1417,Valid
+East,Organic,Ward 7,901.2,Mini Truck,513.5,155.9,2025,Qtr 1,January,24,Valid,Low Collection,Valid,2,WM1036,Valid
+East,Organic,Ward 7,650.9,Mini Truck,552.7,74,2025,Qtr 1,February,21,Valid,Fully Collected,Valid,3,WM1118,Valid
+East,Organic,Ward 7,747.8,Mini Truck,446.4,146.8,2025,Qtr 1,February,23,Valid,Low Collection,Valid,4,WM1522,Valid
+East,Organic,Ward 7,1061.1,Mini Truck,718.4,275.1,2025,Qtr 2,April,28,Valid,Partially Collected,Valid,1,WM1167,Valid
+East,Organic,Ward 7,831.7,Mini Truck,609.6,99.5,2025,Qtr 3,September,22,Valid,Partially Collected,Valid,2,WM1461,Valid
+East,Organic,Ward 7,813.5,Tipper Truck,524.7,198.3,2025,Qtr 3,July,13,Valid,Partially Collected,Valid,4,WM1507,Valid
+East,Organic,Ward 7,844,Tipper Truck,749.6,83.6,2025,Qtr 3,September,1,Valid,Fully Collected,Valid,5,WM1311,Valid
+East,Organic,Ward 7,860.5,Tipper Truck,656.2,86.9,2025,Qtr 3,September,26,Valid,Partially Collected,Valid,4,WM1557,Valid
+East,Organic,Ward 7,849.9,Tipper Truck,537.9,66.7,2025,Qtr 4,October,5,Valid,Low Collection,Valid,3,WM1051,Valid
+East,Organic,Ward 7,734.8,Tipper Truck,458.6,50.5,2025,Qtr 4,October,14,Valid,Low Collection,Valid,5,WM1160,Valid
+East,Organic,Ward 7,1287.2,Tipper Truck,684.4,232.1,2025,Qtr 4,November,20,Valid,Low Collection,Valid,1,WM1375,Valid
+East,Organic,Ward 7,901.8,Tipper Truck,762.7,97.1,2025,Qtr 4,December,4,Valid,Fully Collected,Valid,1,WM1527,Valid
+East,Organic,Ward 8,842.6,Compactor Truck,553.1,191.6,2025,Qtr 2,May,10,Valid,Partially Collected,Valid,3,WM1044,Valid
+East,Organic,Ward 8,750.7,Compactor Truck,494.9,170.2,2025,Qtr 3,August,2,Valid,Partially Collected,Valid,4,WM1242,Valid
+East,Organic,Ward 8,1079.9,Compactor Truck,628.6,154.8,2025,Qtr 4,October,18,Valid,Low Collection,Valid,3,WM1484,Valid
+East,Organic,Ward 8,817,Compactor Truck,538.3,183.2,2025,Qtr 4,November,4,Valid,Partially Collected,Valid,3,WM1590,Valid
+East,Organic,Ward 8,852.7,Compactor Truck,540.4,201.8,2025,Qtr 4,December,4,Valid,Partially Collected,Valid,3,WM1264,Valid
+East,Organic,Ward 8,730,Electric Collection Van,367.7,136.4,2025,Qtr 2,May,22,Valid,Low Collection,Valid,3,WM1094,Valid
+East,Organic,Ward 8,1093.3,Electric Collection Van,800.2,178.3,2025,Qtr 3,July,2,Valid,Partially Collected,Valid,1,WM1406,Valid
+East,Organic,Ward 8,801.1,Electric Collection Van,491.3,155.4,2025,Qtr 3,September,24,Valid,Partially Collected,Valid,3,WM1317,Valid
+East,Organic,Ward 8,1031.6,Mini Truck,693.2,86.5,2025,Qtr 1,March,2,Valid,Low Collection,Valid,4,WM1532,Valid
+East,Organic,Ward 8,709.3,Mini Truck,406,95.8,2025,Qtr 2,April,21,Valid,Low Collection,Valid,4,WM1190,Valid
+East,Organic,Ward 8,860.1,Mini Truck,466.1,155.2,2025,Qtr 2,April,28,Valid,Low Collection,Valid,4,WM1321,Valid
+East,Organic,Ward 8,949.2,Mini Truck,586,63,2025,Qtr 3,September,3,Valid,Low Collection,Valid,4,WM1312,Valid
+East,Organic,Ward 8,923.1,Mini Truck,616.6,216.2,2025,Qtr 4,October,4,Valid,Partially Collected,Valid,1,WM1234,Valid
+East,Organic,Ward 8,865.8,Mini Truck,496.6,156.9,2025,Qtr 4,November,23,Valid,Low Collection,Valid,5,WM1579,Valid
+East,Organic,Ward 8,1267.8,Tipper Truck,818.5,269.1,2025,Qtr 1,January,16,Valid,Partially Collected,Valid,1,WM1562,Valid
+East,Organic,Ward 8,1039.9,Tipper Truck,754,196.9,2025,Qtr 1,February,3,Valid,Partially Collected,Valid,3,WM1033,Valid
+East,Organic,Ward 8,754.2,Tipper Truck,593.5,105.8,2025,Qtr 1,March,7,Valid,Partially Collected,Valid,4,WM1349,Valid
+East,Organic,Ward 8,891.9,Tipper Truck,476,163.4,2025,Qtr 1,March,13,Valid,Low Collection,Valid,3,WM1398,Valid
+East,Organic,Ward 8,933.5,Tipper Truck,683.1,237.2,2025,Qtr 2,April,14,Valid,Fully Collected,Valid,1,WM1534,Valid
+East,Organic,Ward 8,889.5,Tipper Truck,589.7,160,2025,Qtr 2,April,20,Valid,Partially Collected,Valid,2,WM1353,Valid
+East,Organic,Ward 8,925.7,Tipper Truck,585.3,125.5,2025,Qtr 3,July,15,Valid,Low Collection,Valid,1,WM1561,Valid
+East,Organic,Ward 8,1208.4,Tipper Truck,924.7,225.1,2025,Qtr 4,December,9,Valid,Fully Collected,Valid,5,WM1286,Valid
+East,Paper,Ward 7,205.3,Compactor Truck,56.3,138.9,2025,Qtr 2,June,20,Valid,Fully Collected,Valid,4,WM1054,Valid
+East,Paper,Ward 7,377.4,Compactor Truck,136.9,210.1,2025,Qtr 3,September,2,Valid,Partially Collected,Valid,5,WM1080,Valid
+East,Paper,Ward 7,533.1,Compactor Truck,89.2,360.7,2025,Qtr 4,October,21,Valid,Partially Collected,Valid,5,WM1472,Valid
+East,Paper,Ward 7,485.4,Compactor Truck,113.1,266.5,2025,Qtr 4,November,6,Valid,Low Collection,Valid,5,WM1477,Valid
+East,Paper,Ward 7,487.1,Electric Collection Van,170.7,227.8,2025,Qtr 4,November,25,Valid,Partially Collected,Valid,2,WM1179,Valid
+East,Paper,Ward 7,476.4,Electric Collection Van,163.2,265.6,2025,Qtr 4,December,13,Valid,Partially Collected,Valid,2,WM1571,Valid
+East,Paper,Ward 7,321,Mini Truck,133.1,174,2025,Qtr 1,January,8,Valid,Fully Collected,Valid,5,WM1300,Valid
+East,Paper,Ward 7,296.1,Mini Truck,98,178.9,2025,Qtr 4,November,9,Valid,Partially Collected,Valid,4,WM1232,Valid
+East,Paper,Ward 7,407.8,Tipper Truck,127.1,231.6,2025,Qtr 4,November,8,Valid,Partially Collected,Valid,4,WM1146,Valid
+East,Paper,Ward 8,237,Compactor Truck,42.9,138.7,2025,Qtr 1,January,3,Valid,Low Collection,Valid,1,WM1575,Valid
+East,Paper,Ward 8,339.5,Compactor Truck,119.2,211.1,2025,Qtr 1,February,3,Valid,Fully Collected,Valid,3,WM1359,Valid
+East,Paper,Ward 8,389,Compactor Truck,89.6,260.5,2025,Qtr 2,June,10,Valid,Partially Collected,Valid,4,WM1298,Valid
+East,Paper,Ward 8,117.3,Compactor Truck,33.7,67.5,2025,Qtr 2,June,23,Valid,Partially Collected,Valid,3,WM1519,Valid
+East,Paper,Ward 8,370.3,Compactor Truck,82.4,215.2,2025,Qtr 3,August,1,Valid,Partially Collected,Valid,5,WM1266,Valid
+East,Paper,Ward 8,448.9,Compactor Truck,101.1,333.1,2025,Qtr 4,October,15,Valid,Fully Collected,Valid,4,WM1249,Valid
+East,Paper,Ward 8,171.7,Compactor Truck,29.5,124.7,2025,Qtr 4,November,13,Valid,Partially Collected,Valid,1,WM1504,Valid
+East,Paper,Ward 8,297.4,Compactor Truck,70.5,173,2025,Qtr 4,December,28,Valid,Partially Collected,Valid,3,WM1265,Valid
+East,Paper,Ward 8,441.2,Compactor Truck,125.2,188.5,2025,Qtr 4,December,30,Valid,Low Collection,Valid,5,WM1161,Valid
+East,Paper,Ward 8,386.3,Mini Truck,119.6,259,2025,Qtr 2,June,5,Valid,Fully Collected,Valid,1,WM1500,Valid
+East,Paper,Ward 8,333.7,Tipper Truck,61.3,173.4,2025,Qtr 1,January,12,Valid,Low Collection,Valid,5,WM1385,Valid
+East,Paper,Ward 8,420.9,Tipper Truck,75.7,323.3,2025,Qtr 2,May,30,Valid,Partially Collected,Valid,4,WM1065,Valid
+East,Plastic,Ward 7,629.5,Compactor Truck,299.8,186.3,2025,Qtr 1,February,2,Valid,Low Collection,Valid,4,WM1001,Valid
+East,Plastic,Ward 7,316.7,Compactor Truck,125.8,110.3,2025,Qtr 2,June,8,Valid,Low Collection,Valid,1,WM1091,Valid
+East,Plastic,Ward 7,276.7,Compactor Truck,116.6,154.8,2025,Qtr 2,June,9,Valid,Fully Collected,Valid,3,WM1140,Valid
+East,Plastic,Ward 7,587.1,Compactor Truck,344.5,219,2025,Qtr 2,June,10,Valid,Fully Collected,Valid,3,WM1121,Valid
+East,Plastic,Ward 7,248.9,Compactor Truck,87.8,118.6,2025,Qtr 4,October,30,Valid,Partially Collected,Valid,5,WM1038,Valid
+East,Plastic,Ward 7,261.6,Electric Collection Van,145.5,91.1,2025,Qtr 4,November,27,Valid,Partially Collected,Valid,2,WM1345,Valid
+East,Plastic,Ward 7,396.1,Electric Collection Van,189.1,178.8,2025,Qtr 4,December,10,Valid,Partially Collected,Valid,2,WM1081,Valid
+East,Plastic,Ward 7,523.4,Mini Truck,279,223,2025,Qtr 1,February,16,Valid,Fully Collected,Valid,1,WM1018,Valid
+East,Plastic,Ward 7,482.7,Mini Truck,162.3,199.9,2025,Qtr 2,April,12,Valid,Low Collection,Valid,3,WM1111,Valid
+East,Plastic,Ward 7,345.9,Mini Truck,156.9,121.5,2025,Qtr 3,July,1,Valid,Partially Collected,Valid,5,WM1183,Valid
+East,Plastic,Ward 7,275.7,Mini Truck,78.6,109.9,2025,Qtr 3,July,22,Valid,Low Collection,Valid,5,WM1132,Valid
+East,Plastic,Ward 7,540.9,Mini Truck,226.3,275.8,2025,Qtr 4,December,16,Valid,Partially Collected,Valid,2,WM1274,Valid
+East,Plastic,Ward 7,273.8,Tipper Truck,116.9,152,2025,Qtr 3,August,10,Valid,Fully Collected,Valid,5,WM1490,Valid
+East,Plastic,Ward 7,322.8,Tipper Truck,151.9,116.3,2025,Qtr 3,September,12,Valid,Partially Collected,Valid,4,WM1008,Valid
+East,Plastic,Ward 7,286.3,Tipper Truck,104,177,2025,Qtr 4,November,24,Valid,Fully Collected,Valid,3,WM1304,Valid
+East,Plastic,Ward 8,675.7,Compactor Truck,251.6,220.6,2025,Qtr 1,February,7,Valid,Low Collection,Valid,3,WM1580,Valid
+East,Plastic,Ward 8,327.7,Compactor Truck,170.6,96.8,2025,Qtr 1,February,15,Valid,Partially Collected,Valid,3,WM1436,Valid
+East,Plastic,Ward 8,320.6,Compactor Truck,147,100.2,2025,Qtr 2,April,11,Valid,Low Collection,Valid,5,WM1143,Valid
+East,Plastic,Ward 8,413.6,Compactor Truck,149.4,192.4,2025,Qtr 2,June,13,Valid,Partially Collected,Valid,5,WM1267,Valid
+East,Plastic,Ward 8,514.9,Electric Collection Van,196.9,242.2,2025,Qtr 2,June,2,Valid,Partially Collected,Valid,5,WM1165,Valid
+East,Plastic,Ward 8,296.2,Mini Truck,154.4,99.5,2025,Qtr 1,February,5,Valid,Partially Collected,Valid,4,WM1218,Valid
+East,Plastic,Ward 8,242.5,Mini Truck,96.7,124.7,2025,Qtr 4,October,25,Valid,Partially Collected,Valid,4,WM1166,Valid
+East,Plastic,Ward 8,534.1,Mini Truck,293.3,168.3,2025,Qtr 4,October,29,Valid,Partially Collected,Valid,5,WM1524,Valid
+East,Plastic,Ward 8,470.2,Tipper Truck,211.6,182.4,2025,Qtr 1,February,3,Valid,Partially Collected,Valid,4,WM1133,Valid
+East,Plastic,Ward 8,281.6,Tipper Truck,98.1,174,2025,Qtr 1,February,5,Valid,Fully Collected,Valid,2,WM1087,Valid
+East,Plastic,Ward 8,435.8,Tipper Truck,159.3,148.2,2025,Qtr 1,March,15,Valid,Low Collection,Valid,5,WM1224,Valid
+East,Plastic,Ward 8,477.2,Tipper Truck,217.9,148.8,2025,Qtr 1,March,27,Valid,Low Collection,Valid,1,WM1148,Valid
+East,Plastic,Ward 8,308.9,Tipper Truck,146.6,85.7,2025,Qtr 2,May,14,Valid,Low Collection,Valid,1,WM1201,Valid
+East,Plastic,Ward 8,345.2,Tipper Truck,129.7,200,2025,Qtr 3,July,9,Valid,Fully Collected,Valid,3,WM1366,Valid
+East,Plastic,Ward 8,454.1,Tipper Truck,214.6,167.1,2025,Qtr 3,August,4,Valid,Partially Collected,Valid,3,WM1548,Valid
+East,Plastic,Ward 8,459,Tipper Truck,179.3,169.8,2025,Qtr 3,August,30,Valid,Low Collection,Valid,3,WM1372,Valid
+East,Plastic,Ward 8,481.1,Tipper Truck,240.5,161,2025,Qtr 4,November,4,Valid,Partially Collected,Valid,3,WM1093,Valid
+North,E-waste,Ward 1,92.5,Compactor Truck,28.6,56.4,2025,Qtr 2,May,15,Valid,Partially Collected,Valid,3,WM1393,Valid
+North,E-waste,Ward 1,74.5,Compactor Truck,30,30.8,2025,Qtr 4,October,18,Valid,Partially Collected,Valid,1,WM1135,Valid
+North,E-waste,Ward 1,92.7,Mini Truck,17.6,60.8,2025,Qtr 2,June,15,Valid,Partially Collected,Valid,5,WM1506,Valid
+North,E-waste,Ward 2,83,Compactor Truck,24,50.2,2025,Qtr 2,May,19,Valid,Partially Collected,Valid,4,WM1379,Valid
+North,E-waste,Ward 2,91.9,Compactor Truck,47.6,40.3,2025,Qtr 2,June,30,Valid,Fully Collected,Valid,2,WM1185,Valid
+North,E-waste,Ward 2,48.3,Compactor Truck,21.5,18,2025,Qtr 4,December,20,Valid,Partially Collected,Valid,3,WM1064,Valid
+North,E-waste,Ward 2,71.6,Mini Truck,28.5,29.8,2025,Qtr 2,June,8,Valid,Partially Collected,Valid,2,WM1435,Valid
+North,E-waste,Ward 2,82,Mini Truck,35.8,41.2,2025,Qtr 3,September,12,Valid,Partially Collected,Valid,3,WM1175,Valid
+North,E-waste,Ward 2,111.2,Tipper Truck,32.7,60.1,2025,Qtr 4,December,29,Valid,Partially Collected,Valid,3,WM1145,Valid
+North,E-waste,Ward 3,92.1,Compactor Truck,27.5,54.4,2025,Qtr 4,November,5,Valid,Partially Collected,Valid,3,WM1361,Valid
+North,E-waste,Ward 3,94.6,Mini Truck,20,61.2,2025,Qtr 3,September,20,Valid,Partially Collected,Valid,2,WM1236,Valid
+North,E-waste,Ward 3,74.9,Tipper Truck,28.6,45.2,2025,Qtr 1,February,28,Valid,Fully Collected,Valid,3,WM1287,Valid
+North,E-waste,Ward 3,97.8,Tipper Truck,34.2,59,2025,Qtr 2,April,23,Valid,Fully Collected,Valid,2,WM1239,Valid
+North,Glass,Ward 1,225.3,Compactor Truck,28,147.5,2025,Qtr 1,March,20,Valid,Low Collection,Valid,5,WM1142,Valid
+North,Glass,Ward 1,190.7,Compactor Truck,27.4,107.8,2025,Qtr 3,August,20,Valid,Low Collection,Valid,3,WM1475,Valid
+North,Glass,Ward 1,168.3,Compactor Truck,15,101.3,2025,Qtr 4,October,1,Valid,Low Collection,Valid,2,WM1463,Valid
+North,Glass,Ward 1,250.8,Compactor Truck,33,142.5,2025,Qtr 4,December,22,Valid,Low Collection,Valid,3,WM1441,Valid
+North,Glass,Ward 1,229.5,Electric Collection Van,35.4,173,2025,Qtr 4,October,7,Valid,Partially Collected,Valid,2,WM1423,Valid
+North,Glass,Ward 1,238.2,Electric Collection Van,79.2,145.9,2025,Qtr 4,December,30,Valid,Partially Collected,Valid,2,WM1511,Valid
+North,Glass,Ward 1,255.8,Tipper Truck,36,156.1,2025,Qtr 2,April,10,Valid,Low Collection,Valid,1,WM1216,Valid
+North,Glass,Ward 1,127.9,Tipper Truck,19.2,93.7,2025,Qtr 3,July,28,Valid,Partially Collected,Valid,5,WM1570,Valid
+North,Glass,Ward 2,155.4,Compactor Truck,14.7,92.2,2025,Qtr 3,September,21,Valid,Low Collection,Valid,3,WM1174,Valid
+North,Glass,Ward 2,306.9,Electric Collection Van,48.7,196.1,2025,Qtr 2,May,17,Valid,Low Collection,Valid,2,WM1498,Valid
+North,Glass,Ward 2,289.9,Electric Collection Van,70.9,182,2025,Qtr 2,June,21,Valid,Partially Collected,Valid,4,WM1124,Valid
+North,Glass,Ward 2,147.6,Mini Truck,15.1,106.4,2025,Qtr 1,March,14,Valid,Partially Collected,Valid,3,WM1426,Valid
+North,Glass,Ward 2,149.4,Mini Truck,37.6,71,2025,Qtr 1,March,31,Valid,Low Collection,Valid,2,WM1119,Valid
+North,Glass,Ward 2,209,Tipper Truck,29.1,126.2,2025,Qtr 4,December,7,Valid,Low Collection,Valid,4,WM1491,Valid
+North,Glass,Ward 3,193,Compactor Truck,43.8,110.4,2025,Qtr 3,August,9,Valid,Low Collection,Valid,4,WM1494,Valid
+North,Glass,Ward 3,213.7,Compactor Truck,27.9,122.1,2025,Qtr 4,October,17,Valid,Low Collection,Valid,5,WM1261,Valid
+North,Glass,Ward 3,258.1,Compactor Truck,75.5,121,2025,Qtr 4,November,9,Valid,Low Collection,Valid,1,WM1151,Valid
+North,Glass,Ward 3,259.3,Mini Truck,44.8,189.1,2025,Qtr 2,June,1,Valid,Partially Collected,Valid,5,WM1572,Valid
+North,Glass,Ward 3,245,Tipper Truck,45.5,192.6,2025,Qtr 2,April,16,Valid,Fully Collected,Valid,3,WM1481,Valid
+North,Glass,Ward 3,179.7,Tipper Truck,59.2,101.1,2025,Qtr 3,August,5,Valid,Partially Collected,Valid,1,WM1520,Valid
+North,Metal,Ward 1,259.6,Compactor Truck,71.9,134.5,2025,Qtr 3,September,27,Valid,Low Collection,Valid,4,WM1432,Valid
+North,Metal,Ward 1,198.9,Compactor Truck,33.8,138.8,2025,Qtr 4,October,12,Valid,Partially Collected,Valid,1,WM1050,Valid
+North,Metal,Ward 1,135,Electric Collection Van,10.7,95.3,2025,Qtr 2,April,21,Valid,Low Collection,Valid,2,WM1136,Valid
+North,Metal,Ward 1,211.5,Mini Truck,54.3,148.7,2025,Qtr 4,October,15,Valid,Fully Collected,Valid,4,WM1213,Valid
+North,Metal,Ward 1,198.2,Tipper Truck,30.5,145.2,2025,Qtr 1,February,22,Valid,Partially Collected,Valid,5,WM1528,Valid
+North,Metal,Ward 1,140.6,Tipper Truck,11.1,91.7,2025,Qtr 3,July,17,Valid,Low Collection,Valid,5,WM1289,Valid
+North,Metal,Ward 1,183.4,Tipper Truck,26.7,99.2,2025,Qtr 4,December,19,Valid,Low Collection,Valid,2,WM1466,Valid
+North,Metal,Ward 2,204.8,Compactor Truck,52.1,101.5,2025,Qtr 1,March,10,Valid,Low Collection,Valid,5,WM1253,Valid
+North,Metal,Ward 2,210.6,Compactor Truck,49.8,158.1,2025,Qtr 1,March,23,Valid,Fully Collected,Valid,5,WM1363,Valid
+North,Metal,Ward 2,176.5,Compactor Truck,57.9,109.2,2025,Qtr 2,April,6,Valid,Partially Collected,Valid,2,WM1211,Valid
+North,Metal,Ward 2,147.9,Compactor Truck,38.5,95.6,2025,Qtr 4,December,31,Valid,Partially Collected,Valid,3,WM1401,Valid
+North,Metal,Ward 2,174.1,Tipper Truck,26.5,113.7,2025,Qtr 1,March,2,Valid,Partially Collected,Valid,5,WM1041,Valid
+North,Metal,Ward 3,148.6,Compactor Truck,27.9,84.6,2025,Qtr 1,March,2,Valid,Low Collection,Valid,3,WM1467,Valid
+North,Metal,Ward 3,200.2,Compactor Truck,19.4,158.8,2025,Qtr 2,June,8,Valid,Partially Collected,Valid,1,WM1155,Valid
+North,Metal,Ward 3,202,Electric Collection Van,18.7,128.8,2025,Qtr 4,November,23,Valid,Low Collection,Valid,4,WM1364,Valid
+North,Metal,Ward 3,213.5,Tipper Truck,20.6,160.3,2025,Qtr 1,January,2,Valid,Partially Collected,Valid,3,WM1381,Valid
+North,Metal,Ward 3,210.5,Tipper Truck,25.3,145.4,2025,Qtr 2,June,13,Valid,Partially Collected,Valid,3,WM1219,Valid
+North,Metal,Ward 3,141.6,Tipper Truck,11.8,105.2,2025,Qtr 4,November,2,Valid,Partially Collected,Valid,4,WM1589,Valid
+North,Organic,Ward 1,404.7,Compactor Truck,316.6,83.7,2025,Qtr 1,February,13,Valid,Fully Collected,Valid,2,WM1497,Valid
+North,Organic,Ward 1,725.5,Compactor Truck,475.8,112,2025,Qtr 3,August,18,Valid,Partially Collected,Valid,2,WM1245,Valid
+North,Organic,Ward 1,893.2,Compactor Truck,701.6,94.9,2025,Qtr 4,November,24,Valid,Partially Collected,Valid,1,WM1095,Valid
+North,Organic,Ward 1,902.2,Compactor Truck,724.8,159.9,2025,Qtr 4,December,26,Valid,Fully Collected,Valid,2,WM1555,Valid
+North,Organic,Ward 1,972.6,Electric Collection Van,688.4,112.4,2025,Qtr 1,January,3,Valid,Partially Collected,Valid,5,WM1104,Valid
+North,Organic,Ward 1,857.4,Electric Collection Van,574.9,80.7,2025,Qtr 1,March,13,Valid,Low Collection,Valid,4,WM1052,Valid
+North,Organic,Ward 1,749.1,Electric Collection Van,467.2,130.5,2025,Qtr 2,June,28,Valid,Low Collection,Valid,2,WM1444,Valid
+North,Organic,Ward 1,899.9,Electric Collection Van,595.3,180,2025,Qtr 3,July,29,Valid,Partially Collected,Valid,3,WM1129,Valid
+North,Organic,Ward 1,909.7,Electric Collection Van,734.2,148.1,2025,Qtr 4,December,8,Valid,Fully Collected,Valid,4,WM1382,Valid
+North,Organic,Ward 1,823,Mini Truck,456.8,130.2,2025,Qtr 1,March,15,Valid,Low Collection,Valid,2,WM1009,Valid
+North,Organic,Ward 1,789.1,Mini Truck,490.3,186.1,2025,Qtr 2,April,12,Valid,Partially Collected,Valid,4,WM1039,Valid
+North,Organic,Ward 1,814.5,Mini Truck,650.5,110.9,2025,Qtr 2,May,28,Valid,Partially Collected,Valid,1,WM1585,Valid
+North,Organic,Ward 1,879.4,Mini Truck,655.5,170.6,2025,Qtr 2,June,22,Valid,Partially Collected,Valid,4,WM1109,Valid
+North,Organic,Ward 1,768.8,Mini Truck,481.3,150.6,2025,Qtr 3,July,2,Valid,Partially Collected,Valid,1,WM1453,Valid
+North,Organic,Ward 1,628.4,Mini Truck,325.3,118.5,2025,Qtr 4,October,12,Valid,Low Collection,Valid,2,WM1598,Valid
+North,Organic,Ward 1,646.1,Mini Truck,329,111.8,2025,Qtr 4,December,17,Valid,Low Collection,Valid,4,WM1515,Valid
+North,Organic,Ward 1,994.3,Mini Truck,598.8,102.2,2025,Qtr 4,December,28,Valid,Low Collection,Valid,5,WM1347,Valid
+North,Organic,Ward 1,893.8,Tipper Truck,556.7,111.2,2025,Qtr 1,March,8,Valid,Low Collection,Valid,2,WM1469,Valid
+North,Organic,Ward 1,1202.7,Tipper Truck,922.3,114.8,2025,Qtr 2,May,11,Valid,Partially Collected,Valid,2,WM1521,Valid
+North,Organic,Ward 1,779,Tipper Truck,475.1,126,2025,Qtr 2,May,20,Valid,Low Collection,Valid,3,WM1188,Valid
+North,Organic,Ward 1,641.1,Tipper Truck,360.2,96.8,2025,Qtr 2,June,23,Valid,Low Collection,Valid,4,WM1076,Valid
+North,Organic,Ward 1,744.9,Tipper Truck,543.4,93.2,2025,Qtr 3,July,4,Valid,Partially Collected,Valid,5,WM1115,Valid
+North,Organic,Ward 1,946.6,Tipper Truck,745,139.2,2025,Qtr 3,August,23,Valid,Partially Collected,Valid,5,WM1569,Valid
+North,Organic,Ward 1,958.3,Tipper Truck,569.1,201.8,2025,Qtr 3,September,27,Valid,Partially Collected,Valid,1,WM1471,Valid
+North,Organic,Ward 2,723.3,Compactor Truck,528.6,64.4,2025,Qtr 1,February,25,Valid,Partially Collected,Valid,3,WM1182,Valid
+North,Organic,Ward 2,990.1,Compactor Truck,585.5,117.9,2025,Qtr 1,March,29,Valid,Low Collection,Valid,4,WM1593,Valid
+North,Organic,Ward 2,809.8,Compactor Truck,635.1,108.2,2025,Qtr 2,April,20,Valid,Partially Collected,Valid,1,WM1442,Valid
+North,Organic,Ward 2,967.7,Compactor Truck,688.6,222.7,2025,Qtr 2,June,17,Valid,Partially Collected,Valid,5,WM1335,Valid
+North,Organic,Ward 2,953.2,Compactor Truck,774.5,94.3,2025,Qtr 3,August,30,Valid,Partially Collected,Valid,5,WM1156,Valid
+North,Organic,Ward 2,794,Compactor Truck,436,117.2,2025,Qtr 3,September,5,Valid,Low Collection,Valid,2,WM1416,Valid
+North,Organic,Ward 2,860.7,Compactor Truck,581.3,66.6,2025,Qtr 3,September,8,Valid,Low Collection,Valid,3,WM1075,Valid
+North,Organic,Ward 2,848.5,Compactor Truck,455.2,164,2025,Qtr 4,November,21,Valid,Low Collection,Valid,5,WM1035,Valid
+North,Organic,Ward 2,867.3,Compactor Truck,603.9,153.8,2025,Qtr 4,November,22,Valid,Partially Collected,Valid,5,WM1048,Valid
+North,Organic,Ward 2,704.1,Electric Collection Van,444,169.6,2025,Qtr 2,April,18,Valid,Partially Collected,Valid,1,WM1154,Valid
+North,Organic,Ward 2,931.8,Electric Collection Van,560.8,197.5,2025,Qtr 4,December,17,Valid,Partially Collected,Valid,5,WM1451,Valid
+North,Organic,Ward 2,973.2,Mini Truck,707,73.7,2025,Qtr 1,February,22,Valid,Partially Collected,Valid,5,WM1256,Valid
+North,Organic,Ward 2,709.7,Mini Truck,474.2,184,2025,Qtr 3,September,16,Valid,Partially Collected,Valid,5,WM1541,Valid
+North,Organic,Ward 2,867.3,Tipper Truck,629.9,127,2025,Qtr 2,June,2,Valid,Partially Collected,Valid,2,WM1464,Valid
+North,Organic,Ward 2,898,Tipper Truck,615.1,58.3,2025,Qtr 3,July,7,Valid,Low Collection,Valid,5,WM1344,Valid
+North,Organic,Ward 2,446.8,Tipper Truck,307,31.4,2025,Qtr 3,August,9,Valid,Low Collection,Valid,5,WM1137,Valid
+North,Organic,Ward 2,609.5,Tipper Truck,416.1,138.3,2025,Qtr 4,December,9,Valid,Partially Collected,Valid,2,WM1319,Valid
+North,Organic,Ward 3,644.4,Compactor Truck,373.9,88,2025,Qtr 3,August,6,Valid,Low Collection,Valid,1,WM1468,Valid
+North,Organic,Ward 3,1182.3,Compactor Truck,741.2,208.1,2025,Qtr 3,August,30,Valid,Partially Collected,Valid,1,WM1255,Valid
+North,Organic,Ward 3,524.5,Compactor Truck,423.3,44.5,2025,Qtr 4,October,21,Valid,Partially Collected,Valid,2,WM1428,Valid
+North,Organic,Ward 3,793.8,Compactor Truck,558.5,114,2025,Qtr 4,November,10,Valid,Partially Collected,Valid,3,WM1037,Valid
+North,Organic,Ward 3,1112,Electric Collection Van,853.1,202.9,2025,Qtr 1,March,2,Valid,Partially Collected,Valid,2,WM1350,Valid
+North,Organic,Ward 3,600.6,Electric Collection Van,402.7,114.1,2025,Qtr 2,May,7,Valid,Partially Collected,Valid,1,WM1268,Valid
+North,Organic,Ward 3,952,Mini Truck,703.7,167.9,2025,Qtr 2,June,29,Valid,Partially Collected,Valid,5,WM1235,Valid
+North,Organic,Ward 3,545.9,Mini Truck,349.5,128.5,2025,Qtr 3,August,27,Valid,Partially Collected,Valid,3,WM1123,Valid
+North,Organic,Ward 3,1085.2,Mini Truck,853.5,103.4,2025,Qtr 4,November,21,Valid,Partially Collected,Valid,4,WM1565,Valid
+North,Organic,Ward 3,1056.6,Tipper Truck,745.2,157.7,2025,Qtr 2,April,24,Valid,Partially Collected,Valid,2,WM1526,Valid
+North,Organic,Ward 3,627,Tipper Truck,498.8,48.1,2025,Qtr 2,May,3,Valid,Partially Collected,Valid,2,WM1169,Valid
+North,Organic,Ward 3,801.2,Tipper Truck,522.2,106.7,2025,Qtr 2,May,14,Valid,Low Collection,Valid,3,WM1063,Valid
+North,Organic,Ward 3,1091.4,Tipper Truck,657.1,168.9,2025,Qtr 2,May,24,Valid,Low Collection,Valid,4,WM1552,Valid
+North,Organic,Ward 3,843.6,Tipper Truck,653.3,125.6,2025,Qtr 4,October,8,Valid,Partially Collected,Valid,3,WM1320,Valid
+North,Paper,Ward 1,383.3,Compactor Truck,107,214.4,2025,Qtr 3,September,2,Valid,Partially Collected,Valid,4,WM1283,Valid
+North,Paper,Ward 1,329.5,Compactor Truck,117.1,190.7,2025,Qtr 4,October,21,Valid,Partially Collected,Valid,1,WM1092,Valid
+North,Paper,Ward 1,411.6,Compactor Truck,143.7,242,2025,Qtr 4,December,24,Valid,Partially Collected,Valid,3,WM1594,Valid
+North,Paper,Ward 1,454.2,Mini Truck,96.3,227.5,2025,Qtr 2,June,30,Valid,Low Collection,Valid,1,WM1252,Valid
+North,Paper,Ward 1,301.1,Tipper Truck,93.1,127.1,2025,Qtr 2,April,27,Valid,Low Collection,Valid,2,WM1403,Valid
+North,Paper,Ward 1,378.7,Tipper Truck,106.4,176.4,2025,Qtr 3,July,22,Valid,Low Collection,Valid,3,WM1113,Valid
+North,Paper,Ward 2,361.1,Compactor Truck,49.4,197.5,2025,Qtr 4,October,21,Valid,Low Collection,Valid,5,WM1551,Valid
+North,Paper,Ward 2,311.2,Electric Collection Van,89.1,158,2025,Qtr 3,July,27,Valid,Low Collection,Valid,4,WM1116,Valid
+North,Paper,Ward 2,378.9,Tipper Truck,99.5,181.3,2025,Qtr 4,October,12,Valid,Low Collection,Valid,4,WM1210,Valid
+North,Paper,Ward 2,289.5,Tipper Truck,80.1,186.5,2025,Qtr 4,October,31,Valid,Partially Collected,Valid,3,WM1545,Valid
+North,Paper,Ward 3,424.3,Compactor Truck,158.8,203.8,2025,Qtr 1,February,6,Valid,Partially Collected,Valid,1,WM1588,Valid
+North,Paper,Ward 3,308.6,Electric Collection Van,109.5,189.4,2025,Qtr 1,February,21,Valid,Fully Collected,Valid,2,WM1462,Valid
+North,Paper,Ward 3,386.5,Mini Truck,155.3,225,2025,Qtr 1,February,14,Valid,Fully Collected,Valid,4,WM1418,Valid
+North,Paper,Ward 3,383.9,Mini Truck,125.3,187.8,2025,Qtr 1,March,24,Valid,Partially Collected,Valid,2,WM1032,Valid
+North,Paper,Ward 3,353.3,Mini Truck,101.3,240.9,2025,Qtr 2,April,16,Valid,Fully Collected,Valid,2,WM1495,Valid
+North,Paper,Ward 3,451.8,Mini Truck,137.7,223.8,2025,Qtr 3,July,10,Valid,Partially Collected,Valid,5,WM1296,Valid
+North,Paper,Ward 3,403.5,Mini Truck,81,199.1,2025,Qtr 4,October,29,Valid,Low Collection,Valid,2,WM1433,Valid
+North,Plastic,Ward 1,339,Compactor Truck,126.1,143.7,2025,Qtr 1,March,11,Valid,Low Collection,Valid,3,WM1072,Valid
+North,Plastic,Ward 1,371.6,Compactor Truck,117.1,194.8,2025,Qtr 2,May,3,Valid,Partially Collected,Valid,2,WM1371,Valid
+North,Plastic,Ward 1,368.8,Compactor Truck,203.3,109.6,2025,Qtr 2,May,30,Valid,Partially Collected,Valid,2,WM1144,Valid
+North,Plastic,Ward 1,481,Compactor Truck,190.1,259.2,2025,Qtr 2,June,22,Valid,Partially Collected,Valid,1,WM1290,Valid
+North,Plastic,Ward 1,374.4,Compactor Truck,120.5,173.1,2025,Qtr 3,July,8,Valid,Low Collection,Valid,5,WM1549,Valid
+North,Plastic,Ward 1,464.7,Compactor Truck,172.7,228.5,2025,Qtr 3,September,29,Valid,Partially Collected,Valid,5,WM1062,Valid
+North,Plastic,Ward 1,249.4,Compactor Truck,83.9,88.4,2025,Qtr 3,September,30,Valid,Low Collection,Valid,2,WM1512,Valid
+North,Plastic,Ward 1,312.7,Compactor Truck,154,125.8,2025,Qtr 4,October,27,Valid,Partially Collected,Valid,5,WM1149,Valid
+North,Plastic,Ward 1,428.1,Electric Collection Van,202.9,126.8,2025,Qtr 2,June,7,Valid,Low Collection,Valid,3,WM1238,Valid
+North,Plastic,Ward 1,423.4,Electric Collection Van,173.1,147,2025,Qtr 3,July,27,Valid,Low Collection,Valid,2,WM1437,Valid
+North,Plastic,Ward 1,464.1,Mini Truck,142.7,238.5,2025,Qtr 2,April,1,Valid,Partially Collected,Valid,3,WM1508,Valid
+North,Plastic,Ward 1,306.8,Mini Truck,143.7,115.6,2025,Qtr 3,July,18,Valid,Partially Collected,Valid,3,WM1295,Valid
+North,Plastic,Ward 1,218,Mini Truck,130.1,70.5,2025,Qtr 3,August,18,Valid,Partially Collected,Valid,4,WM1599,Valid
+North,Plastic,Ward 1,421.3,Mini Truck,124.7,178,2025,Qtr 4,November,3,Valid,Low Collection,Valid,5,WM1459,Valid
+North,Plastic,Ward 1,334.7,Tipper Truck,125.2,159.3,2025,Qtr 1,January,7,Valid,Partially Collected,Valid,3,WM1478,Valid
+North,Plastic,Ward 1,309.6,Tipper Truck,139,131.6,2025,Qtr 1,January,14,Valid,Partially Collected,Valid,4,WM1117,Valid
+North,Plastic,Ward 1,391.4,Tipper Truck,208.4,162.2,2025,Qtr 3,July,22,Valid,Partially Collected,Valid,2,WM1308,Valid
+North,Plastic,Ward 1,368.2,Tipper Truck,189.3,117.8,2025,Qtr 3,September,21,Valid,Partially Collected,Valid,4,WM1225,Valid
+North,Plastic,Ward 1,231.7,Tipper Truck,124,71.1,2025,Qtr 4,October,8,Valid,Partially Collected,Valid,2,WM1089,Valid
+North,Plastic,Ward 1,484.4,Tipper Truck,219.6,158.1,2025,Qtr 4,December,3,Valid,Low Collection,Valid,2,WM1530,Valid
+North,Plastic,Ward 2,463.2,Compactor Truck,196.3,201.3,2025,Qtr 2,April,24,Valid,Partially Collected,Valid,1,WM1333,Valid
+North,Plastic,Ward 2,441.7,Compactor Truck,174.8,187.3,2025,Qtr 2,June,2,Valid,Partially Collected,Valid,4,WM1425,Valid
+North,Plastic,Ward 2,456.1,Compactor Truck,223.2,179.2,2025,Qtr 2,June,8,Valid,Partially Collected,Valid,3,WM1354,Valid
+North,Plastic,Ward 2,324.8,Compactor Truck,159.1,95,2025,Qtr 4,October,10,Valid,Low Collection,Valid,1,WM1002,Valid
+North,Plastic,Ward 2,536.3,Electric Collection Van,244.2,184.6,2025,Qtr 4,December,12,Valid,Low Collection,Valid,2,WM1383,Valid
+North,Plastic,Ward 2,551.7,Mini Truck,229.2,287.8,2025,Qtr 3,September,1,Valid,Partially Collected,Valid,5,WM1122,Valid
+North,Plastic,Ward 2,514.5,Tipper Truck,212.3,180.9,2025,Qtr 1,January,14,Valid,Low Collection,Valid,2,WM1328,Valid
+North,Plastic,Ward 2,429.4,Tipper Truck,187.4,106.8,2025,Qtr 1,January,29,Valid,Low Collection,Valid,3,WM1127,Valid
+North,Plastic,Ward 2,473.8,Tipper Truck,148.2,258.4,2025,Qtr 1,March,4,Valid,Partially Collected,Valid,1,WM1262,Valid
+North,Plastic,Ward 2,290.2,Tipper Truck,152.1,86,2025,Qtr 2,June,1,Valid,Partially Collected,Valid,1,WM1248,Valid
+North,Plastic,Ward 2,465.2,Tipper Truck,177.3,173.8,2025,Qtr 3,September,14,Valid,Low Collection,Valid,1,WM1223,Valid
+North,Plastic,Ward 3,307.6,Compactor Truck,84.7,147,2025,Qtr 1,February,4,Valid,Low Collection,Valid,2,WM1010,Valid
+North,Plastic,Ward 3,539.4,Compactor Truck,272.1,147.8,2025,Qtr 3,July,22,Valid,Low Collection,Valid,3,WM1456,Valid
+North,Plastic,Ward 3,562.6,Compactor Truck,206.6,181.7,2025,Qtr 3,August,15,Valid,Low Collection,Valid,4,WM1343,Valid
+North,Plastic,Ward 3,432.2,Compactor Truck,191.2,126.1,2025,Qtr 4,October,23,Valid,Low Collection,Valid,3,WM1336,Valid
+North,Plastic,Ward 3,679.6,Electric Collection Van,381.6,276.8,2025,Qtr 3,September,26,Valid,Fully Collected,Valid,2,WM1013,Valid
+North,Plastic,Ward 3,487.7,Electric Collection Van,234.8,236.9,2025,Qtr 4,October,9,Valid,Fully Collected,Valid,4,WM1173,Valid
+North,Plastic,Ward 3,347.5,Mini Truck,110.5,141.9,2025,Qtr 2,April,11,Valid,Low Collection,Valid,4,WM1505,Valid
+North,Plastic,Ward 3,390.7,Mini Truck,216.3,128.7,2025,Qtr 3,August,31,Valid,Partially Collected,Valid,2,WM1162,Valid
+North,Plastic,Ward 3,438.3,Tipper Truck,233.2,166.2,2025,Qtr 3,July,31,Valid,Partially Collected,Valid,3,WM1597,Valid
+North,Plastic,Ward 3,327.4,Tipper Truck,176.4,130.1,2025,Qtr 4,November,12,Valid,Partially Collected,Valid,2,WM1427,Valid
+South,E-waste,Ward 4,143.5,Compactor Truck,29.8,100.7,2025,Qtr 1,February,14,Valid,Partially Collected,Valid,4,WM1386,Valid
+South,E-waste,Ward 4,38.5,Electric Collection Van,13.4,22.5,2025,Qtr 2,April,18,Valid,Partially Collected,Valid,4,WM1271,Valid
+South,E-waste,Ward 4,111.5,Electric Collection Van,35,72.7,2025,Qtr 3,August,26,Valid,Fully Collected,Valid,3,WM1502,Valid
+South,E-waste,Ward 5,91.1,Compactor Truck,23.4,43.3,2025,Qtr 3,September,23,Valid,Low Collection,Valid,1,WM1318,Valid
+South,E-waste,Ward 5,85.3,Compactor Truck,27.9,50.5,2025,Qtr 4,October,6,Valid,Partially Collected,Valid,1,WM1207,Valid
+South,E-waste,Ward 6,80.3,Compactor Truck,15.5,42.9,2025,Qtr 1,March,5,Valid,Low Collection,Valid,5,WM1544,Valid
+South,E-waste,Ward 6,64.8,Compactor Truck,28.9,30.6,2025,Qtr 3,September,12,Valid,Partially Collected,Valid,3,WM1184,Valid
+South,E-waste,Ward 6,107.2,Mini Truck,42.2,34.8,2025,Qtr 1,February,2,Valid,Low Collection,Valid,1,WM1172,Valid
+South,E-waste,Ward 6,85.3,Mini Truck,37.3,43.9,2025,Qtr 2,June,14,Valid,Fully Collected,Valid,5,WM1214,Valid
+South,Glass,Ward 4,391.5,Compactor Truck,81.2,224.4,2025,Qtr 1,January,8,Valid,Low Collection,Valid,3,WM1540,Valid
+South,Glass,Ward 4,233.2,Compactor Truck,43.7,124,2025,Qtr 2,April,2,Valid,Low Collection,Valid,2,WM1483,Valid
+South,Glass,Ward 4,255.6,Compactor Truck,54.5,150.5,2025,Qtr 2,April,8,Valid,Partially Collected,Valid,4,WM1292,Valid
+South,Glass,Ward 4,296.3,Compactor Truck,93.6,156.3,2025,Qtr 3,July,12,Valid,Partially Collected,Valid,1,WM1011,Valid
+South,Glass,Ward 4,163.1,Mini Truck,35.1,76.4,2025,Qtr 1,February,26,Valid,Low Collection,Valid,1,WM1533,Valid
+South,Glass,Ward 4,309.4,Mini Truck,34.7,248.4,2025,Qtr 4,December,15,Valid,Partially Collected,Valid,2,WM1448,Valid
+South,Glass,Ward 4,303.1,Tipper Truck,49,204.4,2025,Qtr 1,February,9,Valid,Partially Collected,Valid,3,WM1310,Valid
+South,Glass,Ward 4,188.9,Tipper Truck,50.7,110.9,2025,Qtr 1,March,7,Valid,Partially Collected,Valid,2,WM1251,Valid
+South,Glass,Ward 4,226.1,Tipper Truck,55.5,162.3,2025,Qtr 2,June,6,Valid,Fully Collected,Valid,3,WM1547,Valid
+South,Glass,Ward 5,317.2,Compactor Truck,49.2,237.6,2025,Qtr 2,April,29,Valid,Partially Collected,Valid,4,WM1066,Valid
+South,Glass,Ward 5,253.9,Compactor Truck,46.7,199.3,2025,Qtr 3,August,27,Valid,Fully Collected,Valid,3,WM1003,Valid
+South,Glass,Ward 5,199.5,Compactor Truck,43.2,96.6,2025,Qtr 4,December,23,Valid,Low Collection,Valid,3,WM1012,Valid
+South,Glass,Ward 5,212,Electric Collection Van,24.1,133.9,2025,Qtr 4,October,20,Valid,Low Collection,Valid,4,WM1591,Valid
+South,Glass,Ward 5,300.1,Mini Truck,50.4,163,2025,Qtr 4,December,29,Valid,Low Collection,Valid,5,WM1356,Valid
+South,Glass,Ward 5,272.4,Tipper Truck,25.2,160.3,2025,Qtr 4,December,1,Valid,Low Collection,Valid,1,WM1324,Valid
+South,Glass,Ward 6,252.4,Compactor Truck,91.3,142.9,2025,Qtr 1,February,12,Valid,Partially Collected,Valid,1,WM1365,Valid
+South,Glass,Ward 6,234.6,Compactor Truck,58.4,165.3,2025,Qtr 4,December,8,Valid,Fully Collected,Valid,3,WM1348,Valid
+South,Metal,Ward 4,237.9,Compactor Truck,55.6,162,2025,Qtr 1,March,8,Valid,Partially Collected,Valid,1,WM1023,Valid
+South,Metal,Ward 4,211.3,Compactor Truck,24.8,129,2025,Qtr 2,April,9,Valid,Low Collection,Valid,4,WM1509,Valid
+South,Metal,Ward 4,168.6,Compactor Truck,17.7,113.7,2025,Qtr 4,November,7,Valid,Low Collection,Valid,4,WM1560,Valid
+South,Metal,Ward 4,177.8,Mini Truck,39.1,116.1,2025,Qtr 4,November,13,Valid,Partially Collected,Valid,4,WM1492,Valid
+South,Metal,Ward 4,186.9,Tipper Truck,18.1,121.1,2025,Qtr 4,December,5,Valid,Low Collection,Valid,2,WM1438,Valid
+South,Metal,Ward 5,189.9,Compactor Truck,36.1,133.5,2025,Qtr 2,April,6,Valid,Partially Collected,Valid,1,WM1380,Valid
+South,Metal,Ward 5,148.4,Compactor Truck,33.2,77.7,2025,Qtr 3,September,30,Valid,Low Collection,Valid,3,WM1378,Valid
+South,Metal,Ward 5,194.5,Compactor Truck,24.2,140.8,2025,Qtr 4,October,17,Valid,Partially Collected,Valid,2,WM1559,Valid
+South,Metal,Ward 5,144.3,Mini Truck,19.9,105.7,2025,Qtr 1,January,18,Valid,Partially Collected,Valid,1,WM1574,Valid
+South,Metal,Ward 5,180.4,Tipper Truck,17.6,127.6,2025,Qtr 3,August,18,Valid,Partially Collected,Valid,4,WM1085,Valid
+South,Metal,Ward 5,182.5,Tipper Truck,26.3,123,2025,Qtr 4,October,1,Valid,Partially Collected,Valid,2,WM1360,Valid
+South,Metal,Ward 5,190,Tipper Truck,39.4,133.7,2025,Qtr 4,October,4,Valid,Partially Collected,Valid,5,WM1247,Valid
+South,Metal,Ward 6,183.5,Compactor Truck,39.7,106.9,2025,Qtr 3,July,26,Valid,Low Collection,Valid,3,WM1079,Valid
+South,Metal,Ward 6,190.8,Electric Collection Van,39,96.1,2025,Qtr 1,January,16,Valid,Low Collection,Valid,1,WM1056,Valid
+South,Metal,Ward 6,124.3,Electric Collection Van,27.9,87.7,2025,Qtr 1,March,31,Valid,Partially Collected,Valid,5,WM1315,Valid
+South,Metal,Ward 6,199.2,Tipper Truck,27.1,138.9,2025,Qtr 2,April,7,Valid,Partially Collected,Valid,5,WM1209,Valid
+South,Metal,Ward 6,98.6,Tipper Truck,11.4,65.1,2025,Qtr 4,December,4,Valid,Low Collection,Valid,4,WM1586,Valid
+South,Organic,Ward 4,595.6,Compactor Truck,377.8,63.8,2025,Qtr 1,January,8,Valid,Low Collection,Valid,4,WM1233,Valid
+South,Organic,Ward 4,923.7,Compactor Truck,833.1,78.1,2025,Qtr 1,January,25,Valid,Fully Collected,Valid,4,WM1387,Valid
+South,Organic,Ward 4,517.8,Compactor Truck,313.4,112,2025,Qtr 1,February,1,Valid,Partially Collected,Valid,1,WM1196,Valid
+South,Organic,Ward 4,1006.1,Compactor Truck,704,151.3,2025,Qtr 1,February,4,Valid,Partially Collected,Valid,1,WM1581,Valid
+South,Organic,Ward 4,976.7,Compactor Truck,589.4,130.4,2025,Qtr 4,October,11,Valid,Low Collection,Valid,2,WM1402,Valid
+South,Organic,Ward 4,688.6,Electric Collection Van,398.2,86.4,2025,Qtr 2,June,18,Valid,Low Collection,Valid,5,WM1176,Valid
+South,Organic,Ward 4,664.2,Electric Collection Van,454.8,49.4,2025,Qtr 2,June,27,Valid,Low Collection,Valid,5,WM1282,Valid
+South,Organic,Ward 4,480.9,Electric Collection Van,356.1,72.1,2025,Qtr 3,July,1,Valid,Partially Collected,Valid,4,WM1055,Valid
+South,Organic,Ward 4,654.2,Electric Collection Van,483.2,103.3,2025,Qtr 3,July,14,Valid,Partially Collected,Valid,2,WM1351,Valid
+South,Organic,Ward 4,1068,Electric Collection Van,648.2,217.1,2025,Qtr 4,October,2,Valid,Partially Collected,Valid,5,WM1493,Valid
+South,Organic,Ward 4,741,Mini Truck,495.7,168.2,2025,Qtr 1,January,9,Valid,Partially Collected,Valid,1,WM1170,Valid
+South,Organic,Ward 4,1169,Mini Truck,668.9,161.1,2025,Qtr 3,July,7,Valid,Low Collection,Valid,1,WM1017,Valid
+South,Organic,Ward 4,853.2,Tipper Truck,606,144.3,2025,Qtr 1,January,10,Valid,Partially Collected,Valid,4,WM1429,Valid
+South,Organic,Ward 4,634.3,Tipper Truck,494.4,46.1,2025,Qtr 1,March,26,Valid,Partially Collected,Valid,3,WM1326,Valid
+South,Organic,Ward 4,912.2,Tipper Truck,582.6,130.7,2025,Qtr 2,April,24,Valid,Low Collection,Valid,5,WM1400,Valid
+South,Organic,Ward 4,732.2,Tipper Truck,454.8,137.7,2025,Qtr 4,November,10,Valid,Partially Collected,Valid,2,WM1006,Valid
+South,Organic,Ward 5,1126.7,Compactor Truck,791.4,251,2025,Qtr 1,January,19,Valid,Partially Collected,Valid,5,WM1584,Valid
+South,Organic,Ward 5,502.9,Compactor Truck,369.7,63.9,2025,Qtr 1,January,30,Valid,Partially Collected,Valid,3,WM1439,Valid
+South,Organic,Ward 5,673.7,Compactor Truck,533.1,55.9,2025,Qtr 1,February,25,Valid,Partially Collected,Valid,4,WM1390,Valid
+South,Organic,Ward 5,860.5,Compactor Truck,533.4,161.4,2025,Qtr 2,May,13,Valid,Partially Collected,Valid,2,WM1194,Valid
+South,Organic,Ward 5,673.5,Compactor Truck,571.9,68.4,2025,Qtr 3,July,2,Valid,Fully Collected,Valid,4,WM1405,Valid
+South,Organic,Ward 5,955.7,Compactor Truck,650.2,139.6,2025,Qtr 3,August,4,Valid,Partially Collected,Valid,1,WM1270,Valid
+South,Organic,Ward 5,997.8,Electric Collection Van,669.4,137.3,2025,Qtr 1,January,10,Valid,Partially Collected,Valid,2,WM1454,Valid
+South,Organic,Ward 5,832.2,Electric Collection Van,697.4,84.1,2025,Qtr 1,March,29,Valid,Partially Collected,Valid,1,WM1384,Valid
+South,Organic,Ward 5,832.4,Mini Truck,600.8,67,2025,Qtr 1,January,16,Valid,Partially Collected,Valid,5,WM1250,Valid
+South,Organic,Ward 5,1045.2,Mini Truck,802.1,212.3,2025,Qtr 4,October,31,Valid,Fully Collected,Valid,3,WM1101,Valid
+South,Organic,Ward 5,760.6,Tipper Truck,537.3,60.4,2025,Qtr 1,February,25,Valid,Low Collection,Valid,1,WM1273,Valid
+South,Organic,Ward 5,792.8,Tipper Truck,565.4,188.8,2025,Qtr 1,March,13,Valid,Fully Collected,Valid,4,WM1543,Valid
+South,Organic,Ward 5,963.1,Tipper Truck,685.4,65.3,2025,Qtr 2,April,25,Valid,Low Collection,Valid,5,WM1447,Valid
+South,Organic,Ward 5,1030.5,Tipper Truck,839.7,136.7,2025,Qtr 3,August,31,Valid,Partially Collected,Valid,5,WM1237,Valid
+South,Organic,Ward 5,880.7,Tipper Truck,714.5,126.4,2025,Qtr 3,September,13,Valid,Fully Collected,Valid,5,WM1204,Valid
+South,Organic,Ward 5,792.6,Tipper Truck,586.9,187.8,2025,Qtr 3,September,26,Valid,Fully Collected,Valid,2,WM1215,Valid
+South,Organic,Ward 5,1025.1,Tipper Truck,726.7,82.6,2025,Qtr 3,September,30,Valid,Low Collection,Valid,3,WM1391,Valid
+South,Organic,Ward 5,964.2,Tipper Truck,805.3,73.9,2025,Qtr 4,December,4,Valid,Partially Collected,Valid,5,WM1452,Valid
+South,Organic,Ward 6,659.8,Compactor Truck,528.9,95.5,2025,Qtr 1,February,8,Valid,Partially Collected,Valid,1,WM1171,Valid
+South,Organic,Ward 6,852.1,Compactor Truck,547.5,140.3,2025,Qtr 1,February,8,Valid,Partially Collected,Valid,5,WM1460,Valid
+South,Organic,Ward 6,958.2,Compactor Truck,686.3,207.6,2025,Qtr 1,March,24,Valid,Partially Collected,Valid,2,WM1078,Valid
+South,Organic,Ward 6,620.4,Compactor Truck,443,104.4,2025,Qtr 2,June,12,Valid,Partially Collected,Valid,4,WM1186,Valid
+South,Organic,Ward 6,730.2,Compactor Truck,531.8,150.2,2025,Qtr 2,June,16,Valid,Partially Collected,Valid,1,WM1205,Valid
+South,Organic,Ward 6,1022.5,Compactor Truck,846.1,149.9,2025,Qtr 2,June,29,Valid,Fully Collected,Valid,3,WM1284,Valid
+South,Organic,Ward 6,848.1,Compactor Truck,528.9,112.5,2025,Qtr 3,September,5,Valid,Low Collection,Valid,4,WM1257,Valid
+South,Organic,Ward 6,938.8,Compactor Truck,569.4,149.7,2025,Qtr 3,September,7,Valid,Low Collection,Valid,1,WM1098,Valid
+South,Organic,Ward 6,863.5,Compactor Truck,493.9,146.3,2025,Qtr 3,September,19,Valid,Low Collection,Valid,3,WM1015,Valid
+South,Organic,Ward 6,645.5,Electric Collection Van,319.5,122.6,2025,Qtr 2,May,29,Valid,Low Collection,Valid,5,WM1164,Valid
+South,Organic,Ward 6,589.4,Mini Truck,384.6,129,2025,Qtr 1,March,26,Valid,Partially Collected,Valid,1,WM1486,Valid
+South,Organic,Ward 6,640.3,Mini Truck,448.4,112.4,2025,Qtr 2,May,16,Valid,Partially Collected,Valid,1,WM1022,Valid
+South,Organic,Ward 6,1057.4,Mini Truck,726,185.6,2025,Qtr 2,June,11,Valid,Partially Collected,Valid,1,WM1030,Valid
+South,Organic,Ward 6,816.9,Mini Truck,537.2,127.5,2025,Qtr 3,July,5,Valid,Partially Collected,Valid,2,WM1445,Valid
+South,Organic,Ward 6,814.7,Mini Truck,625.2,67.4,2025,Qtr 3,September,9,Valid,Partially Collected,Valid,3,WM1587,Valid
+South,Organic,Ward 6,944.9,Mini Truck,526.2,180.8,2025,Qtr 4,December,5,Valid,Low Collection,Valid,5,WM1421,Valid
+South,Organic,Ward 6,779.3,Tipper Truck,503.1,180.9,2025,Qtr 1,February,4,Valid,Partially Collected,Valid,2,WM1376,Valid
+South,Organic,Ward 6,1182.5,Tipper Truck,726.4,115.9,2025,Qtr 1,February,24,Valid,Low Collection,Valid,1,WM1457,Valid
+South,Paper,Ward 4,276.3,Electric Collection Van,61.2,172.7,2025,Qtr 1,February,1,Valid,Partially Collected,Valid,4,WM1007,Valid
+South,Paper,Ward 4,266.8,Mini Truck,88.2,149.6,2025,Qtr 2,June,10,Valid,Partially Collected,Valid,3,WM1004,Valid
+South,Paper,Ward 4,441.1,Mini Truck,85.4,227.8,2025,Qtr 4,October,12,Valid,Low Collection,Valid,3,WM1107,Valid
+South,Paper,Ward 4,417.5,Tipper Truck,146.1,239.6,2025,Qtr 1,February,17,Valid,Partially Collected,Valid,2,WM1434,Valid
+South,Paper,Ward 4,243.4,Tipper Truck,46.5,156.8,2025,Qtr 3,August,12,Valid,Partially Collected,Valid,1,WM1269,Valid
+South,Paper,Ward 4,383.5,Tipper Truck,143,204.1,2025,Qtr 4,November,3,Valid,Partially Collected,Valid,1,WM1019,Valid
+South,Paper,Ward 5,338.9,Compactor Truck,64.8,221.1,2025,Qtr 1,January,12,Valid,Partially Collected,Valid,1,WM1138,Valid
+South,Paper,Ward 5,375.5,Compactor Truck,95.3,170.9,2025,Qtr 4,October,30,Valid,Low Collection,Valid,1,WM1334,Valid
+South,Paper,Ward 5,370,Electric Collection Van,81,177.5,2025,Qtr 1,January,25,Valid,Low Collection,Valid,1,WM1518,Valid
+South,Paper,Ward 5,202.9,Electric Collection Van,58,123.8,2025,Qtr 1,March,12,Valid,Partially Collected,Valid,5,WM1523,Valid
+South,Paper,Ward 5,468.4,Electric Collection Van,68.5,264.6,2025,Qtr 3,July,4,Valid,Low Collection,Valid,5,WM1556,Valid
+South,Paper,Ward 6,187.3,Compactor Truck,35.1,99.5,2025,Qtr 1,March,2,Valid,Low Collection,Valid,5,WM1187,Valid
+South,Paper,Ward 6,345.7,Compactor Truck,69.3,190.7,2025,Qtr 2,May,26,Valid,Low Collection,Valid,1,WM1440,Valid
+South,Paper,Ward 6,305.2,Compactor Truck,56.9,155.7,2025,Qtr 3,August,21,Valid,Low Collection,Valid,5,WM1099,Valid
+South,Paper,Ward 6,371.9,Compactor Truck,132,188.9,2025,Qtr 3,August,23,Valid,Partially Collected,Valid,3,WM1600,Valid
+South,Paper,Ward 6,462.4,Compactor Truck,138,204.3,2025,Qtr 3,September,19,Valid,Low Collection,Valid,3,WM1177,Valid
+South,Paper,Ward 6,313.5,Compactor Truck,65.5,240.9,2025,Qtr 4,October,31,Valid,Fully Collected,Valid,1,WM1084,Valid
+South,Paper,Ward 6,424.1,Compactor Truck,94.1,303.2,2025,Qtr 4,December,5,Valid,Partially Collected,Valid,5,WM1024,Valid
+South,Paper,Ward 6,271.1,Compactor Truck,114,143.5,2025,Qtr 4,December,15,Valid,Partially Collected,Valid,3,WM1293,Valid
+South,Paper,Ward 6,216.6,Electric Collection Van,72.1,90.6,2025,Qtr 2,May,13,Valid,Low Collection,Valid,3,WM1301,Valid
+South,Paper,Ward 6,292.9,Electric Collection Van,63.2,141.5,2025,Qtr 4,November,16,Valid,Low Collection,Valid,3,WM1396,Valid
+South,Paper,Ward 6,419.2,Mini Truck,136.8,213.9,2025,Qtr 1,February,17,Valid,Partially Collected,Valid,3,WM1074,Valid
+South,Paper,Ward 6,357.3,Tipper Truck,79.1,231,2025,Qtr 4,December,4,Valid,Partially Collected,Valid,1,WM1577,Valid
+South,Plastic,Ward 4,679.9,Compactor Truck,242.2,279.7,2025,Qtr 1,January,6,Valid,Low Collection,Valid,1,WM1410,Valid
+South,Plastic,Ward 4,325.3,Compactor Truck,123.7,112,2025,Qtr 2,May,4,Valid,Low Collection,Valid,2,WM1199,Valid
+South,Plastic,Ward 4,505.7,Compactor Truck,208.3,201.1,2025,Qtr 3,July,17,Valid,Partially Collected,Valid,2,WM1539,Valid
+South,Plastic,Ward 4,482.3,Electric Collection Van,126.8,208.7,2025,Qtr 1,January,28,Valid,Low Collection,Valid,5,WM1069,Valid
+South,Plastic,Ward 4,377.3,Electric Collection Van,131.3,153.2,2025,Qtr 1,January,31,Valid,Low Collection,Valid,4,WM1280,Valid
+South,Plastic,Ward 4,374.6,Electric Collection Van,98.5,163.9,2025,Qtr 3,July,11,Valid,Low Collection,Valid,2,WM1578,Valid
+South,Plastic,Ward 4,414.1,Mini Truck,257.8,151.9,2025,Qtr 3,August,7,Valid,Fully Collected,Valid,2,WM1394,Valid
+South,Plastic,Ward 4,503.9,Mini Truck,284.6,154,2025,Qtr 4,December,18,Valid,Partially Collected,Valid,3,WM1200,Valid
+South,Plastic,Ward 4,475.7,Tipper Truck,165.2,278.1,2025,Qtr 3,September,11,Valid,Partially Collected,Valid,1,WM1422,Valid
+South,Plastic,Ward 4,300.3,Tipper Truck,139.9,135.6,2025,Qtr 4,October,14,Valid,Partially Collected,Valid,3,WM1016,Valid
+South,Plastic,Ward 4,535.2,Tipper Truck,265,191.6,2025,Qtr 4,December,8,Valid,Partially Collected,Valid,4,WM1409,Valid
+South,Plastic,Ward 5,576.8,Compactor Truck,246.6,312.2,2025,Qtr 1,January,29,Valid,Fully Collected,Valid,3,WM1217,Valid
+South,Plastic,Ward 5,404.4,Compactor Truck,216.3,176.6,2025,Qtr 1,February,21,Valid,Fully Collected,Valid,1,WM1100,Valid
+South,Plastic,Ward 5,359.6,Compactor Truck,149.5,179,2025,Qtr 2,May,6,Valid,Partially Collected,Valid,2,WM1197,Valid
+South,Plastic,Ward 5,399.1,Compactor Truck,221.2,167,2025,Qtr 2,June,18,Valid,Fully Collected,Valid,3,WM1073,Valid
+South,Plastic,Ward 5,530,Compactor Truck,215.9,243.7,2025,Qtr 3,July,23,Valid,Partially Collected,Valid,1,WM1158,Valid
+South,Plastic,Ward 5,465.2,Compactor Truck,181.6,145.2,2025,Qtr 4,November,22,Valid,Low Collection,Valid,5,WM1358,Valid
+South,Plastic,Ward 5,312.6,Compactor Truck,89.4,139.3,2025,Qtr 4,December,9,Valid,Low Collection,Valid,1,WM1181,Valid
+South,Plastic,Ward 5,565.5,Electric Collection Van,198.2,236.9,2025,Qtr 2,June,16,Valid,Low Collection,Valid,4,WM1222,Valid
+South,Plastic,Ward 5,292.6,Electric Collection Van,140.2,138.1,2025,Qtr 3,July,28,Valid,Fully Collected,Valid,1,WM1288,Valid
+South,Plastic,Ward 5,376.7,Mini Truck,159.2,128.5,2025,Qtr 1,January,31,Valid,Low Collection,Valid,3,WM1431,Valid
+South,Plastic,Ward 5,438.3,Mini Truck,131.4,229.7,2025,Qtr 1,March,6,Valid,Partially Collected,Valid,3,WM1230,Valid
+South,Plastic,Ward 5,480.9,Mini Truck,198.5,151.4,2025,Qtr 2,June,26,Valid,Low Collection,Valid,4,WM1276,Valid
+South,Plastic,Ward 5,422.9,Tipper Truck,199.8,204.2,2025,Qtr 2,April,22,Valid,Fully Collected,Valid,2,WM1226,Valid
+South,Plastic,Ward 5,417.4,Tipper Truck,237.2,162.5,2025,Qtr 3,August,3,Valid,Fully Collected,Valid,1,WM1260,Valid
+South,Plastic,Ward 5,377.3,Tipper Truck,176.7,165.7,2025,Qtr 3,September,29,Valid,Partially Collected,Valid,3,WM1059,Valid
+South,Plastic,Ward 5,378.3,Tipper Truck,144.6,127.2,2025,Qtr 4,October,5,Valid,Low Collection,Valid,1,WM1014,Valid
+South,Plastic,Ward 6,437.8,Compactor Truck,180.7,165.1,2025,Qtr 1,January,9,Valid,Low Collection,Valid,1,WM1369,Valid
+South,Plastic,Ward 6,460.1,Compactor Truck,244,185,2025,Qtr 1,January,31,Valid,Partially Collected,Valid,5,WM1246,Valid
+South,Plastic,Ward 6,220.8,Compactor Truck,88.2,88.9,2025,Qtr 1,February,9,Valid,Partially Collected,Valid,3,WM1322,Valid
+South,Plastic,Ward 6,465.5,Compactor Truck,280.5,178.4,2025,Qtr 3,July,13,Valid,Fully Collected,Valid,5,WM1488,Valid
+South,Plastic,Ward 6,408.7,Compactor Truck,198.6,161.6,2025,Qtr 3,September,19,Valid,Partially Collected,Valid,1,WM1430,Valid
+South,Plastic,Ward 6,623.9,Compactor Truck,355.6,194.1,2025,Qtr 4,October,9,Valid,Partially Collected,Valid,4,WM1370,Valid
+South,Plastic,Ward 6,566.9,Electric Collection Van,258.8,213.1,2025,Qtr 1,February,7,Valid,Partially Collected,Valid,1,WM1258,Valid
+South,Plastic,Ward 6,416.9,Electric Collection Van,141.1,185.6,2025,Qtr 3,July,2,Valid,Low Collection,Valid,3,WM1180,Valid
+South,Plastic,Ward 6,512.1,Mini Truck,238.2,216.6,2025,Qtr 2,April,11,Valid,Partially Collected,Valid,3,WM1281,Valid
+South,Plastic,Ward 6,392.3,Tipper Truck,138.5,243.9,2025,Qtr 2,April,16,Valid,Fully Collected,Valid,5,WM1096,Valid
+South,Plastic,Ward 6,482.4,Tipper Truck,227.6,122.7,2025,Qtr 2,May,31,Valid,Low Collection,Valid,3,WM1496,Valid
+South,Plastic,Ward 6,428.4,Tipper Truck,259.6,140,2025,Qtr 3,August,30,Valid,Partially Collected,Valid,1,WM1446,Valid
+South,Plastic,Ward 6,483.5,Tipper Truck,153.6,279.7,2025,Qtr 4,October,28,Valid,Partially Collected,Valid,1,WM1028,Valid
+West,E-waste,Ward 10,110.3,Compactor Truck,41.5,50.8,2025,Qtr 3,July,24,Valid,Partially Collected,Valid,5,WM1134,Valid
+West,E-waste,Ward 10,85.9,Mini Truck,31,31.3,2025,Qtr 3,September,15,Valid,Low Collection,Valid,5,WM1110,Valid
+West,E-waste,Ward 10,65,Tipper Truck,32,29.1,2025,Qtr 2,May,1,Valid,Partially Collected,Valid,3,WM1254,Valid
+West,E-waste,Ward 10,81,Tipper Truck,21.7,51.2,2025,Qtr 4,November,3,Valid,Partially Collected,Valid,2,WM1513,Valid
+West,E-waste,Ward 9,93.9,Compactor Truck,25.8,47.2,2025,Qtr 1,February,25,Valid,Low Collection,Valid,3,WM1357,Valid
+West,E-waste,Ward 9,90.2,Compactor Truck,35.2,52.2,2025,Qtr 1,March,25,Valid,Fully Collected,Valid,5,WM1567,Valid
+West,E-waste,Ward 9,102.5,Compactor Truck,37.8,33.2,2025,Qtr 2,June,8,Valid,Low Collection,Valid,3,WM1407,Valid
+West,E-waste,Ward 9,107.4,Compactor Truck,20.1,54.6,2025,Qtr 3,September,13,Valid,Low Collection,Valid,5,WM1086,Valid
+West,E-waste,Ward 9,52.5,Compactor Truck,14.6,30.2,2025,Qtr 4,November,26,Valid,Partially Collected,Valid,5,WM1220,Valid
+West,E-waste,Ward 9,78.4,Mini Truck,32,29.8,2025,Qtr 2,June,30,Valid,Low Collection,Valid,4,WM1203,Valid
+West,E-waste,Ward 9,96,Mini Truck,37.9,49.1,2025,Qtr 3,August,17,Valid,Partially Collected,Valid,1,WM1240,Valid
+West,E-waste,Ward 9,81.5,Mini Truck,34.9,41.3,2025,Qtr 3,September,19,Valid,Partially Collected,Valid,2,WM1212,Valid
+West,E-waste,Ward 9,64.5,Mini Truck,15,39.9,2025,Qtr 4,October,14,Valid,Partially Collected,Valid,1,WM1476,Valid
+West,E-waste,Ward 9,99.8,Mini Truck,17.3,58.5,2025,Qtr 4,November,16,Valid,Low Collection,Valid,2,WM1558,Valid
+West,Glass,Ward 10,259.4,Compactor Truck,57.3,136.9,2025,Qtr 1,February,26,Valid,Low Collection,Valid,1,WM1058,Valid
+West,Glass,Ward 10,231.2,Compactor Truck,76.9,117,2025,Qtr 2,April,13,Valid,Partially Collected,Valid,5,WM1314,Valid
+West,Glass,Ward 10,216.1,Mini Truck,33.8,175,2025,Qtr 2,April,12,Valid,Fully Collected,Valid,2,WM1413,Valid
+West,Glass,Ward 10,173.2,Mini Truck,20.9,131.4,2025,Qtr 4,October,21,Valid,Partially Collected,Valid,3,WM1103,Valid
+West,Glass,Ward 10,270.9,Tipper Truck,44.5,151.4,2025,Qtr 2,April,21,Valid,Low Collection,Valid,4,WM1307,Valid
+West,Glass,Ward 10,344.7,Tipper Truck,35.9,224.9,2025,Qtr 3,July,18,Valid,Low Collection,Valid,4,WM1305,Valid
+West,Glass,Ward 9,224.9,Compactor Truck,27.4,171.6,2025,Qtr 2,April,15,Valid,Partially Collected,Valid,5,WM1450,Valid
+West,Glass,Ward 9,267.8,Compactor Truck,51.6,159.7,2025,Qtr 3,September,26,Valid,Low Collection,Valid,3,WM1377,Valid
+West,Glass,Ward 9,200.4,Compactor Truck,48.8,94.2,2025,Qtr 4,October,30,Valid,Low Collection,Valid,3,WM1482,Valid
+West,Glass,Ward 9,221.3,Compactor Truck,33.1,120.5,2025,Qtr 4,December,21,Valid,Low Collection,Valid,5,WM1404,Valid
+West,Glass,Ward 9,284.7,Electric Collection Van,76.7,131.1,2025,Qtr 1,February,8,Valid,Low Collection,Valid,1,WM1516,Valid
+West,Glass,Ward 9,261,Mini Truck,79.9,128.1,2025,Qtr 3,July,26,Valid,Low Collection,Valid,1,WM1131,Valid
+West,Glass,Ward 9,190.3,Mini Truck,50.7,103.5,2025,Qtr 4,October,18,Valid,Partially Collected,Valid,5,WM1105,Valid
+West,Glass,Ward 9,295.5,Tipper Truck,55,219,2025,Qtr 2,April,27,Valid,Partially Collected,Valid,2,WM1554,Valid
+West,Metal,Ward 10,145.7,Compactor Truck,19.1,98.7,2025,Qtr 3,August,20,Valid,Partially Collected,Valid,3,WM1458,Valid
+West,Metal,Ward 10,209,Compactor Truck,24.6,149.4,2025,Qtr 3,September,20,Valid,Partially Collected,Valid,4,WM1395,Valid
+West,Metal,Ward 10,190.4,Compactor Truck,40.6,142.8,2025,Qtr 4,October,30,Valid,Fully Collected,Valid,4,WM1553,Valid
+West,Metal,Ward 10,189.7,Compactor Truck,20.1,148.1,2025,Qtr 4,December,17,Valid,Partially Collected,Valid,4,WM1195,Valid
+West,Metal,Ward 10,208.9,Electric Collection Van,43.2,158,2025,Qtr 1,February,11,Valid,Fully Collected,Valid,3,WM1120,Valid
+West,Metal,Ward 10,161.4,Electric Collection Van,16.1,116.9,2025,Qtr 2,April,13,Valid,Partially Collected,Valid,4,WM1152,Valid
+West,Metal,Ward 10,143.8,Electric Collection Van,40.5,97.1,2025,Qtr 3,August,13,Valid,Fully Collected,Valid,3,WM1323,Valid
+West,Metal,Ward 9,137.3,Compactor Truck,32.3,90,2025,Qtr 1,January,7,Valid,Partially Collected,Valid,4,WM1415,Valid
+West,Metal,Ward 9,235.9,Electric Collection Van,29.1,140,2025,Qtr 4,October,15,Valid,Low Collection,Valid,2,WM1106,Valid
+West,Metal,Ward 9,149.6,Mini Truck,29.3,93.7,2025,Qtr 1,January,3,Valid,Partially Collected,Valid,2,WM1465,Valid
+West,Metal,Ward 9,168.3,Mini Truck,25.2,138.3,2025,Qtr 3,July,10,Valid,Fully Collected,Valid,5,WM1449,Valid
+West,Metal,Ward 9,161.9,Tipper Truck,47.1,97.6,2025,Qtr 3,July,26,Valid,Partially Collected,Valid,4,WM1126,Valid
+West,Organic,Ward 10,888.4,Compactor Truck,692.3,117.2,2025,Qtr 1,January,9,Valid,Partially Collected,Valid,3,WM1272,Valid
+West,Organic,Ward 10,1264,Compactor Truck,983.3,207.9,2025,Qtr 1,February,4,Valid,Partially Collected,Valid,2,WM1243,Valid
+West,Organic,Ward 10,844.8,Compactor Truck,631.9,140.1,2025,Qtr 2,April,26,Valid,Partially Collected,Valid,2,WM1368,Valid
+West,Organic,Ward 10,703,Compactor Truck,524.8,66.8,2025,Qtr 3,July,31,Valid,Partially Collected,Valid,5,WM1228,Valid
+West,Organic,Ward 10,788.8,Compactor Truck,454,94.4,2025,Qtr 3,August,19,Valid,Low Collection,Valid,4,WM1040,Valid
+West,Organic,Ward 10,651.1,Compactor Truck,451.2,149.3,2025,Qtr 3,August,20,Valid,Partially Collected,Valid,3,WM1130,Valid
+West,Organic,Ward 10,843,Compactor Truck,522.3,114.9,2025,Qtr 4,October,20,Valid,Low Collection,Valid,1,WM1596,Valid
+West,Organic,Ward 10,1024.4,Compactor Truck,782.1,103,2025,Qtr 4,December,3,Valid,Partially Collected,Valid,5,WM1061,Valid
+West,Organic,Ward 10,942.8,Compactor Truck,773.9,135.8,2025,Qtr 4,December,20,Valid,Fully Collected,Valid,1,WM1355,Valid
+West,Organic,Ward 10,793.1,Compactor Truck,550.8,146.2,2025,Qtr 4,December,21,Valid,Partially Collected,Valid,2,WM1046,Valid
+West,Organic,Ward 10,511.9,Electric Collection Van,326.8,100.2,2025,Qtr 2,April,17,Valid,Partially Collected,Valid,1,WM1342,Valid
+West,Organic,Ward 10,867.8,Electric Collection Van,710.6,72.8,2025,Qtr 4,October,13,Valid,Partially Collected,Valid,2,WM1025,Valid
+West,Organic,Ward 10,975.7,Mini Truck,702,212.3,2025,Qtr 1,March,29,Valid,Partially Collected,Valid,4,WM1097,Valid
+West,Organic,Ward 10,959,Mini Truck,720.6,70.8,2025,Qtr 2,April,14,Valid,Partially Collected,Valid,5,WM1299,Valid
+West,Organic,Ward 10,1013.1,Mini Truck,657,83.2,2025,Qtr 2,June,17,Valid,Low Collection,Valid,5,WM1114,Valid
+West,Organic,Ward 10,699.3,Mini Truck,632.8,55.4,2025,Qtr 2,June,18,Valid,Fully Collected,Valid,4,WM1485,Valid
+West,Organic,Ward 10,762.5,Mini Truck,478.5,165.2,2025,Qtr 3,July,19,Valid,Partially Collected,Valid,3,WM1331,Valid
+West,Organic,Ward 10,1007.8,Tipper Truck,754.7,121.3,2025,Qtr 1,February,8,Valid,Partially Collected,Valid,2,WM1583,Valid
+West,Organic,Ward 10,1067.8,Tipper Truck,700.3,119.7,2025,Qtr 1,February,12,Valid,Low Collection,Valid,4,WM1538,Valid
+West,Organic,Ward 10,963.1,Tipper Truck,570.6,92.8,2025,Qtr 1,February,22,Valid,Low Collection,Valid,2,WM1408,Valid
+West,Organic,Ward 10,530.4,Tipper Truck,349.9,108.9,2025,Qtr 1,March,5,Valid,Partially Collected,Valid,4,WM1411,Valid
+West,Organic,Ward 10,963.8,Tipper Truck,581.3,147,2025,Qtr 1,March,28,Valid,Low Collection,Valid,3,WM1510,Valid
+West,Organic,Ward 10,732.3,Tipper Truck,567.2,91.2,2025,Qtr 2,May,16,Valid,Partially Collected,Valid,3,WM1332,Valid
+West,Organic,Ward 10,799.4,Tipper Truck,505.7,83.3,2025,Qtr 2,June,29,Valid,Low Collection,Valid,4,WM1563,Valid
+West,Organic,Ward 10,765.5,Tipper Truck,548.8,207.4,2025,Qtr 3,August,26,Valid,Fully Collected,Valid,5,WM1244,Valid
+West,Organic,Ward 10,943.1,Tipper Truck,534,116.7,2025,Qtr 4,October,22,Valid,Low Collection,Valid,4,WM1291,Valid
+West,Organic,Ward 10,802.9,Tipper Truck,632.5,70.3,2025,Qtr 4,October,23,Valid,Partially Collected,Valid,3,WM1227,Valid
+West,Organic,Ward 9,781.9,Compactor Truck,544.3,152.1,2025,Qtr 1,March,7,Valid,Partially Collected,Valid,1,WM1392,Valid
+West,Organic,Ward 9,704.6,Compactor Truck,513.6,178.4,2025,Qtr 2,June,8,Valid,Fully Collected,Valid,4,WM1005,Valid
+West,Organic,Ward 9,940.7,Compactor Truck,571.2,115.7,2025,Qtr 2,June,20,Valid,Low Collection,Valid,5,WM1474,Valid
+West,Organic,Ward 9,862.7,Compactor Truck,532.2,67.5,2025,Qtr 2,June,21,Valid,Low Collection,Valid,3,WM1367,Valid
+West,Organic,Ward 9,832.2,Compactor Truck,499.4,113.3,2025,Qtr 3,July,22,Valid,Low Collection,Valid,1,WM1330,Valid
+West,Organic,Ward 9,744.6,Compactor Truck,471.9,169,2025,Qtr 4,October,4,Valid,Partially Collected,Valid,1,WM1042,Valid
+West,Organic,Ward 9,1130.9,Compactor Truck,811.7,300.6,2025,Qtr 4,November,26,Valid,Fully Collected,Valid,4,WM1592,Valid
+West,Organic,Ward 9,917.9,Compactor Truck,577.1,181.3,2025,Qtr 4,December,1,Valid,Partially Collected,Valid,5,WM1529,Valid
+West,Organic,Ward 9,1063.2,Electric Collection Van,657,108.2,2025,Qtr 1,March,28,Valid,Low Collection,Valid,3,WM1566,Valid
+West,Organic,Ward 9,598.1,Electric Collection Van,363.5,55.9,2025,Qtr 2,June,14,Valid,Low Collection,Valid,4,WM1020,Valid
+West,Organic,Ward 9,796.4,Electric Collection Van,634.1,71.9,2025,Qtr 4,November,28,Valid,Partially Collected,Valid,2,WM1202,Valid
+West,Organic,Ward 9,934.7,Electric Collection Van,533.2,152.5,2025,Qtr 4,December,25,Valid,Low Collection,Valid,5,WM1141,Valid
+West,Organic,Ward 9,832.9,Mini Truck,586.9,185.7,2025,Qtr 1,February,21,Valid,Partially Collected,Valid,1,WM1241,Valid
+West,Organic,Ward 9,839.7,Mini Truck,559.2,153.7,2025,Qtr 1,March,2,Valid,Partially Collected,Valid,1,WM1168,Valid
+West,Organic,Ward 9,404.3,Mini Truck,289.4,48.9,2025,Qtr 2,April,2,Valid,Partially Collected,Valid,3,WM1568,Valid
+West,Organic,Ward 9,605,Mini Truck,477.2,99.9,2025,Qtr 2,April,25,Valid,Fully Collected,Valid,2,WM1088,Valid
+West,Organic,Ward 9,889.4,Mini Truck,595.1,200.4,2025,Qtr 3,July,2,Valid,Partially Collected,Valid,2,WM1021,Valid
+West,Organic,Ward 9,940,Mini Truck,699.4,75.4,2025,Qtr 3,July,4,Valid,Partially Collected,Valid,3,WM1420,Valid
+West,Organic,Ward 9,755.1,Tipper Truck,661.7,75.9,2025,Qtr 1,January,21,Valid,Fully Collected,Valid,2,WM1542,Valid
+West,Organic,Ward 9,799.3,Tipper Truck,507.1,158.5,2025,Qtr 2,April,8,Valid,Partially Collected,Valid,4,WM1206,Valid
+West,Organic,Ward 9,939.1,Tipper Truck,690.9,83.7,2025,Qtr 2,April,20,Valid,Partially Collected,Valid,4,WM1263,Valid
+West,Organic,Ward 9,927.5,Tipper Truck,556.1,171.9,2025,Qtr 2,May,1,Valid,Low Collection,Valid,3,WM1077,Valid
+West,Organic,Ward 9,1246.7,Tipper Truck,753.8,179.7,2025,Qtr 3,August,1,Valid,Low Collection,Valid,1,WM1424,Valid
+West,Organic,Ward 9,1019.9,Tipper Truck,765.1,141.6,2025,Qtr 4,November,18,Valid,Partially Collected,Valid,5,WM1517,Valid
+West,Organic,Ward 9,712.7,Tipper Truck,485,59.5,2025,Qtr 4,December,20,Valid,Low Collection,Valid,3,WM1208,Valid
+West,Paper,Ward 10,310.9,Compactor Truck,50.5,169.4,2025,Qtr 4,October,7,Valid,Low Collection,Valid,3,WM1489,Valid
+West,Paper,Ward 10,118.6,Mini Truck,25.1,70.1,2025,Qtr 3,July,4,Valid,Partially Collected,Valid,5,WM1159,Valid
+West,Paper,Ward 10,344.5,Tipper Truck,107.5,186.2,2025,Qtr 1,February,13,Valid,Partially Collected,Valid,5,WM1313,Valid
+West,Paper,Ward 10,390.7,Tipper Truck,113.4,188.5,2025,Qtr 4,December,22,Valid,Low Collection,Valid,4,WM1325,Valid
+West,Paper,Ward 9,377.2,Compactor Truck,117.9,178.7,2025,Qtr 1,February,16,Valid,Low Collection,Valid,5,WM1221,Valid
+West,Paper,Ward 9,327.6,Compactor Truck,72.3,230.7,2025,Qtr 2,June,12,Valid,Partially Collected,Valid,4,WM1047,Valid
+West,Paper,Ward 9,228.7,Compactor Truck,78.6,147.6,2025,Qtr 3,July,22,Valid,Fully Collected,Valid,1,WM1034,Valid
+West,Paper,Ward 9,439.2,Electric Collection Van,179.7,238.1,2025,Qtr 2,April,14,Valid,Fully Collected,Valid,4,WM1573,Valid
+West,Paper,Ward 9,383,Electric Collection Van,94.5,193.6,2025,Qtr 3,August,31,Valid,Low Collection,Valid,5,WM1108,Valid
+West,Paper,Ward 9,243.9,Mini Truck,69.2,171.9,2025,Qtr 2,May,30,Valid,Fully Collected,Valid,3,WM1163,Valid
+West,Paper,Ward 9,412.3,Mini Truck,84.1,245,2025,Qtr 2,June,11,Valid,Low Collection,Valid,3,WM1285,Valid
+West,Paper,Ward 9,141.2,Tipper Truck,36.6,65.9,2025,Qtr 1,January,20,Valid,Low Collection,Valid,5,WM1546,Valid
+West,Paper,Ward 9,377,Tipper Truck,146.7,208,2025,Qtr 4,November,22,Valid,Partially Collected,Valid,1,WM1362,Valid
+West,Plastic,Ward 10,460.9,Compactor Truck,258.4,157.9,2025,Qtr 1,January,25,Valid,Partially Collected,Valid,3,WM1045,Valid
+West,Plastic,Ward 10,150.5,Compactor Truck,55.1,71.3,2025,Qtr 1,February,16,Valid,Partially Collected,Valid,5,WM1157,Valid
+West,Plastic,Ward 10,507.1,Compactor Truck,205.9,234.9,2025,Qtr 2,May,2,Valid,Partially Collected,Valid,1,WM1487,Valid
+West,Plastic,Ward 10,499.5,Compactor Truck,198.5,163.3,2025,Qtr 2,June,21,Valid,Low Collection,Valid,5,WM1070,Valid
+West,Plastic,Ward 10,374.4,Electric Collection Van,226.3,127.4,2025,Qtr 2,June,2,Valid,Partially Collected,Valid,3,WM1275,Valid
+West,Plastic,Ward 10,598.8,Electric Collection Van,218.4,217.9,2025,Qtr 3,September,6,Valid,Low Collection,Valid,4,WM1550,Valid
+West,Plastic,Ward 10,379.1,Electric Collection Van,187.9,138.7,2025,Qtr 3,September,13,Valid,Partially Collected,Valid,5,WM1043,Valid
+West,Plastic,Ward 10,444.1,Mini Truck,167.2,148.5,2025,Qtr 2,May,17,Valid,Low Collection,Valid,2,WM1576,Valid
+West,Plastic,Ward 10,518.7,Mini Truck,136.2,238.3,2025,Qtr 2,May,30,Valid,Low Collection,Valid,2,WM1373,Valid
+West,Plastic,Ward 10,416.4,Tipper Truck,128,158.3,2025,Qtr 1,February,9,Valid,Low Collection,Valid,2,WM1480,Valid
+West,Plastic,Ward 10,456.3,Tipper Truck,229,156.6,2025,Qtr 1,March,14,Valid,Partially Collected,Valid,3,WM1102,Valid
+West,Plastic,Ward 10,421.2,Tipper Truck,202.2,111.3,2025,Qtr 2,April,27,Valid,Low Collection,Valid,5,WM1525,Valid
+West,Plastic,Ward 10,470.9,Tipper Truck,228.4,174.7,2025,Qtr 4,December,18,Valid,Partially Collected,Valid,2,WM1503,Valid
+West,Plastic,Ward 9,346.3,Compactor Truck,137.5,170.4,2025,Qtr 1,January,17,Valid,Partially Collected,Valid,2,WM1352,Valid
+West,Plastic,Ward 9,488.1,Compactor Truck,203.4,240.4,2025,Qtr 1,January,24,Valid,Partially Collected,Valid,5,WM1279,Valid
+West,Plastic,Ward 9,341.4,Compactor Truck,102.9,159.7,2025,Qtr 1,February,18,Valid,Low Collection,Valid,1,WM1414,Valid
+West,Plastic,Ward 9,434.6,Compactor Truck,196.5,144,2025,Qtr 1,March,28,Valid,Low Collection,Valid,1,WM1327,Valid
+West,Plastic,Ward 9,234.5,Compactor Truck,99.3,129.8,2025,Qtr 4,October,7,Valid,Fully Collected,Valid,5,WM1128,Valid
+West,Plastic,Ward 9,423,Compactor Truck,225,135.1,2025,Qtr 4,October,31,Valid,Partially Collected,Valid,1,WM1090,Valid
+West,Plastic,Ward 9,353.5,Compactor Truck,142.6,190.6,2025,Qtr 4,October,31,Valid,Partially Collected,Valid,4,WM1388,Valid
+West,Plastic,Ward 9,500.5,Compactor Truck,153.1,219.2,2025,Qtr 4,December,14,Valid,Low Collection,Valid,4,WM1340,Valid
+West,Plastic,Ward 9,445.2,Electric Collection Van,163.9,173.3,2025,Qtr 1,February,21,Valid,Low Collection,Valid,4,WM1306,Valid
+West,Plastic,Ward 9,354,Electric Collection Van,212.3,120.3,2025,Qtr 2,April,4,Valid,Partially Collected,Valid,1,WM1346,Valid
+West,Plastic,Ward 9,319,Mini Truck,176.3,104.2,2025,Qtr 1,January,4,Valid,Partially Collected,Valid,4,WM1303,Valid
+West,Plastic,Ward 9,408,Mini Truck,243.7,153.9,2025,Qtr 1,January,13,Valid,Fully Collected,Valid,5,WM1147,Valid
+West,Plastic,Ward 9,344.8,Mini Truck,110.8,163.9,2025,Qtr 1,February,18,Valid,Low Collection,Valid,1,WM1443,Valid
+West,Plastic,Ward 9,336.8,Tipper Truck,109.5,183.1,2025,Qtr 1,February,28,Valid,Partially Collected,Valid,5,WM1083,Valid
+West,Plastic,Ward 9,329.1,Tipper Truck,149.1,107.6,2025,Qtr 2,May,27,Valid,Low Collection,Valid,3,WM1027,Valid
+West,Plastic,Ward 9,556.6,Tipper Truck,193.2,204.4,2025,Qtr 2,June,9,Valid,Low Collection,Valid,1,WM1082,Valid
+West,Plastic,Ward 9,383.3,Tipper Truck,205.1,124.8,2025,Qtr 2,June,20,Valid,Partially Collected,Valid,2,WM1277,Valid
